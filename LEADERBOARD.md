@@ -1,6 +1,6 @@
 # Free LLM API leaderboard
 
-Auto-generated 2026-11-28T23:08:08Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
+Auto-generated 2026-11-29T14:46:07Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
 
 **59** ranked providers · **28** more with quota but no verified model tier · **155** unverified entries · baseline = MiniMax M3.1 Flash (p50).
 
@@ -42,7 +42,7 @@ These publish a daily quota but never name a benchmark-listed model, so they can
 | Ultra Router | $28.00 | 2 | — | email | [ultrarouter.org](https://ultrarouter.org/v1) |
 | 启源星 | $50.00 | 1 | — | email | [chuan.sylu.cc](https://chuan.sylu.cc/v1) |
 | 橘子API | $50.00 | 80 | — | email | [api.juziai.cc](https://api.juziai.cc/v1) |
-| xxzl 公益站 | $3.00 | 8 | — | github | [ai.1tim.com](https://ai.1tim.com/v1) |
+| xxzl 公益站 | $3.00 | 6 | — | github | [ai.1tim.com](https://ai.1tim.com/v1) |
 | BudsAI | $4.00 | 53 | 60 RPD | email | [apichat.budsin.dev](https://apichat.budsin.dev/v1) |
 | Rinko NAI 生图公益站 | $3.52 | — | — | unknown | [nai.rinko.ai](https://nai.rinko.ai/sign-up) |
 | DGB 公益站 | $1.00 | 6 | — | email | [freeapi.dgbmc.top](https://freeapi.dgbmc.top/v1) |

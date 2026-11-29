@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T23:08:08Z",
+  "last_updated": "2026-11-29T14:46:07Z",
   "prompt_version": "2026-11-25.1",
   "coverage": {
     "sources_configured": 46,
@@ -18,7 +18,7 @@
       "role": "agg",
       "candidates": 0,
       "domains": 4,
-      "bytes": 104930
+      "bytes": 105337
     },
     {
       "url": "https://agentrouter.org",
@@ -32,7 +32,7 @@
       "role": "modelindex",
       "candidates": 0,
       "domains": 0,
-      "bytes": 925001
+      "bytes": 923610
     },
     {
       "url": "https://www.china-ai-arbitrage.xyz/free-tokens",
@@ -67,7 +67,7 @@
       "role": "agg",
       "candidates": 0,
       "domains": 5,
-      "bytes": 118494
+      "bytes": 118302
     },
     {
       "url": "https://raw.githubusercontent.com/HughPython/free-llm-api-cn/main/README.md",
@@ -81,7 +81,7 @@
       "role": "agg",
       "candidates": 0,
       "domains": 132,
-      "bytes": 248261
+      "bytes": 247805
     },
     {
       "url": "https://raw.githubusercontent.com/hanzohanzhe/Grandet/main/README.md",
@@ -123,7 +123,7 @@
       "role": "agg",
       "candidates": 0,
       "domains": 3,
-      "bytes": 56802
+      "bytes": 56855
     },
     {
       "url": "https://opencheap.si/models",
@@ -144,7 +144,7 @@
       "role": "agg",
       "candidates": 0,
       "domains": 43,
-      "bytes": 862372
+      "bytes": 861307
     },
     {
       "url": "https://tools.launchllama.co/products/opencheap",
@@ -158,7 +158,7 @@
       "role": "agg",
       "candidates": 0,
       "domains": 15,
-      "bytes": 329754
+      "bytes": 337554
     },
     {
       "url": "https://www.openprice.cc",
@@ -186,7 +186,7 @@
       "role": "modelindex",
       "candidates": 0,
       "domains": 0,
-      "bytes": 167975
+      "bytes": 167831
     },
     {
       "url": "https://apitokennav.com",
@@ -235,7 +235,7 @@
       "role": "agg",
       "candidates": 0,
       "domains": 19,
-      "bytes": 423513
+      "bytes": 423711
     },
     {
       "url": "https://raw.githubusercontent.com/jliushi/ai-relay/main/README.md",
