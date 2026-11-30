@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T23:30:22Z",
+  "last_updated": "2026-11-30T17:48:18Z",
   "prompt_version": "2026-11-25.1",
   "coverage": {
     "sources_configured": 46,
@@ -18,7 +18,7 @@
       "role": "agg",
       "candidates": 0,
       "domains": 4,
-      "bytes": 105337
+      "bytes": 106011
     },
     {
       "url": "https://agentrouter.org",
@@ -32,14 +32,14 @@
       "role": "modelindex",
       "candidates": 0,
       "domains": 0,
-      "bytes": 923610
+      "bytes": 911160
     },
     {
       "url": "https://www.china-ai-arbitrage.xyz/free-tokens",
       "role": "seed",
       "candidates": 34,
       "domains": 40,
-      "bytes": 201083
+      "bytes": 201160
     },
     {
       "url": "https://qubax.ai/models",
@@ -60,14 +60,14 @@
       "role": "agg",
       "candidates": 0,
       "domains": 43,
-      "bytes": 415587
+      "bytes": 415603
     },
     {
       "url": "https://priceai.cc",
       "role": "agg",
       "candidates": 0,
       "domains": 5,
-      "bytes": 118302
+      "bytes": 118303
     },
     {
       "url": "https://raw.githubusercontent.com/HughPython/free-llm-api-cn/main/README.md",
@@ -116,21 +116,21 @@
       "role": "agg",
       "candidates": 0,
       "domains": 7,
-      "bytes": 3790479
+      "bytes": 3552878
     },
     {
       "url": "https://www.apizdm.com",
       "role": "agg",
       "candidates": 0,
       "domains": 3,
-      "bytes": 56855
+      "bytes": 56947
     },
     {
       "url": "https://opencheap.si/models",
       "role": "seed",
       "candidates": 1,
       "domains": 5,
-      "bytes": 921633
+      "bytes": 920363
     },
     {
       "url": "https://raw.githubusercontent.com/posstos/ai-relay-welfare/main/README.md",
@@ -144,21 +144,21 @@
       "role": "agg",
       "candidates": 0,
       "domains": 43,
-      "bytes": 861307
+      "bytes": 860445
     },
     {
       "url": "https://tools.launchllama.co/products/opencheap",
       "role": "agg",
       "candidates": 0,
       "domains": 32,
-      "bytes": 157134
+      "bytes": 157043
     },
     {
       "url": "https://www.cocoloop.cn",
       "role": "agg",
       "candidates": 0,
       "domains": 15,
-      "bytes": 337554
+      "bytes": 337115
     },
     {
       "url": "https://www.openprice.cc",
@@ -172,7 +172,7 @@
       "role": "agg",
       "candidates": 0,
       "domains": 12,
-      "bytes": 194284
+      "bytes": 193907
     },
     {
       "url": "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md",
@@ -186,7 +186,7 @@
       "role": "modelindex",
       "candidates": 0,
       "domains": 0,
-      "bytes": 167831
+      "bytes": 168118
     },
     {
       "url": "https://apitokennav.com",
@@ -235,7 +235,7 @@
       "role": "agg",
       "candidates": 0,
       "domains": 19,
-      "bytes": 423711
+      "bytes": 430739
     },
     {
       "url": "https://raw.githubusercontent.com/jliushi/ai-relay/main/README.md",
@@ -249,35 +249,35 @@
       "role": "seed",
       "candidates": 13,
       "domains": 0,
-      "bytes": 108688
+      "bytes": 108824
     },
     {
       "url": "https://opencheap.si",
       "role": "seed",
       "candidates": 1,
       "domains": 18,
-      "bytes": 282744
+      "bytes": 284252
     },
     {
       "url": "https://grandet.ai",
       "role": "agg",
       "candidates": 0,
       "domains": 2,
-      "bytes": 34708
+      "bytes": 34993
     },
     {
       "url": "https://www.aiapipk.com/directory",
       "role": "agg",
       "candidates": 0,
-      "domains": 29,
-      "bytes": 248125
+      "domains": 27,
+      "bytes": 252076
     },
     {
       "url": "https://www.getcheapai.com/model?sort=input",
       "role": "agg",
       "candidates": 0,
       "domains": 9,
-      "bytes": 312868
+      "bytes": 326912
     },
     {
       "url": "https://raw.githubusercontent.com/howardpen9/awesome-ai-api-proxy/main/README.md",
@@ -333,7 +333,7 @@
       "role": "seed",
       "candidates": 2,
       "domains": 7,
-      "bytes": 189973
+      "bytes": 189961
     }
   ],
   "failed_sources": []
