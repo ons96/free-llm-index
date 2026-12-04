@@ -1,8 +1,8 @@
 # Free LLM API leaderboard
 
-Auto-generated 2026-12-03T19:11:13Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
+Auto-generated 2026-12-04T14:09:44Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
 
-**58** ranked providers · **27** more with quota but no verified model tier · **156** unverified entries · baseline = MiniMax M3.1 Flash (p50).
+**57** ranked providers · **27** more with quota but no verified model tier · **156** unverified entries · baseline = MiniMax M3.1 Flash (p50).
 
 | # | Provider | Best free model | Tier | Daily check-in | Rate limit | Signup | Endpoint | Score |
 |---|----------|-----------------|------|----------------|------------|--------|----------|-------|
@@ -29,8 +29,8 @@ Auto-generated 2026-12-03T19:11:13Z by the GitHub Actions pipeline in this repo.
 | 21 | **Any Router** | GPT-5.6 Sol | 91 | 25 usd | — | invite | [anyrouter.top](https://anyrouter.top/register) | 28.8 |
 | 22 | **NOFX** | GPT-5.6 Sol | 91 | 5 pts | — | invite | [nofx.one](https://nofx.one/zh-CN/sign-in) | 28.8 |
 | 23 | **ze（芙芙中转站）** | GPT-5.6 Sol | 91 | — | — | invite | [api2.kscsnkli.site](https://api2.kscsnkli.site/sign-up) | 28.8 |
-| 24 | **哈基猫API** | GPT-5.5 | 89 | — ⚠️ | — | email | [hjmapi.923578.xyz](https://hjmapi.923578.xyz/v1) | 28.5 |
-| 25 | **KiosAPI** | GLM-5.3 | 80 | — | — | email | [kiosapi.com](https://kiosapi.com/v1) | 28.5 |
+| 24 | **KiosAPI** | GLM-5.3 | 80 | — | — | email | [kiosapi.com](https://kiosapi.com/v1) | 28.5 |
+| 25 | **肖恩Ai** | GPT-5.5 | 89 | 2000 pts | — | invite | [free.supxh.xin](https://free.supxh.xin/register) | 28.2 |
 
 ## Generous quotas, model tier not verifiable (27)
 
@@ -39,7 +39,7 @@ These publish a daily quota but never name a benchmark-listed model, so they can
 | Provider | Daily check-in | Models advertised | Rate limit | Signup | Endpoint |
 |---|---|---|---|---|---|
 | Future Hub | $20.00 | 57 | — | github | [api.futureppo.top](https://api.futureppo.top/v1) |
-| Ultra Router | $28.00 | 1 | — | email | [ultrarouter.org](https://ultrarouter.org/v1) |
+| Ultra Router | $28.00 | — | — | email | [ultrarouter.org](https://ultrarouter.org/v1) |
 | 启源星 | $50.00 | 3 | — | email | [chuan.sylu.cc](https://chuan.sylu.cc/v1) |
 | 橘子API | $50.00 | 80 | — | email | [api.juziai.cc](https://api.juziai.cc/v1) |
 | xxzl 公益站 | $3.00 | 4 | — | github | [ai.1tim.com](https://ai.1tim.com/v1) |
