@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T05:54:30Z",
+    "generated_at": "2026-12-08T17:28:05Z",
     "prompt_version": "2026-11-25.1",
     "tier_source": "live:modelbenchmark.io",
     "cny_usd_rate": 0.1408,
     "baseline_percentile": 50,
     "counts": {
-      "ranked": 60,
-      "quota_only": 26,
-      "unverified": 156,
-      "offline": 6,
-      "total": 270
+      "ranked": 61,
+      "quota_only": 27,
+      "unverified": 157,
+      "offline": 0,
+      "total": 268
     },
     "openrouter_free_models": 15
   },
@@ -46,7 +46,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: anthropic / openai",
         "policy: 每日签到 available",
@@ -90,7 +90,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "check-in amount ambiguous",
         "protocols: openai / anthropic",
@@ -136,7 +136,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-12-06T14:53:51Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -174,7 +174,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -219,7 +219,7 @@
         "https://haha0510.github.io/llm-api-public-stations"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -232,12 +232,51 @@
       "quota_score": 40.36
     },
     {
+      "id": "dc8492ec8279",
+      "provider": "Impact Relay",
+      "endpoint_url": "https://api.impact-relay.com/v1",
+      "backend_host": "api.impact-relay.com",
+      "dedupe_key": "dom:impact-relay.com",
+      "models_free": 1,
+      "best_free_model": "DeepSeek V4.1 Flash",
+      "tier_score": 84,
+      "tier_source": "live:modelbenchmark.io",
+      "checkin_raw": "—",
+      "checkin_daily_value": 0.0,
+      "checkin_currency": "usd",
+      "checkin_usd_equiv": 0.0,
+      "checkin_confidence": "high",
+      "rate_limit_raw": "调用，每个 Key 每分钟 120 次（见官方文档）。接入方面提供 openai / anthropic 协议入口，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个",
+      "rpm": 120,
+      "rpd": null,
+      "signup_method": "email",
+      "signup_score": 0.9,
+      "status": "online",
+      "sources": [
+        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
+      ],
+      "first_seen": "2026-12-08T17:28:05Z",
+      "last_seen": "2026-12-08T17:28:05Z",
+      "notes": [
+        "protocols: openai / anthropic"
+      ],
+      "below_baseline": false,
+      "corroborations": 0,
+      "site_url": "https://impact-relay.com/sign-up",
+      "models": [
+        "DeepSeek V4.1 Flash"
+      ],
+      "models_count": 32,
+      "score": 41.58,
+      "quota_score": 0.0
+    },
+    {
       "id": "7a36c5f0e7be",
       "provider": "SunAPI",
       "endpoint_url": "",
       "backend_host": "",
       "dedupe_key": "dom:",
-      "models_free": 65,
+      "models_free": 64,
       "best_free_model": "GPT-6 Astra",
       "tier_score": 99,
       "tier_source": "live:modelbenchmark.io",
@@ -264,7 +303,7 @@
         "https://liumowan.github.io/Free-API"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: Anthropic + OpenAI",
         "protocols: 仅 gpt-6.1-sol（倍率 0.5）",
@@ -289,7 +328,6 @@
         "Gemini 3.5 Flash",
         "Claude Sonnet 5",
         "Claude Haiku 5.5",
-        "Gemini 3.6 Flash",
         "Claude Sonnet 4",
         "Mistral Large 4",
         "Claude Fable 5",
@@ -371,7 +409,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "check-in amount ambiguous",
         "protocols: anthropic / openai",
@@ -385,7 +423,7 @@
         "Claude Opus 5",
         "GLM-5.2"
       ],
-      "models_count": 67,
+      "models_count": 68,
       "score": 36.828,
       "quota_score": 0.0
     },
@@ -414,7 +452,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -452,7 +490,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic"
       ],
@@ -496,7 +534,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai"
       ],
@@ -540,7 +578,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -579,7 +617,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -616,7 +654,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic",
         "policy: 每日签到 available"
@@ -625,46 +663,6 @@
       "corroborations": 0,
       "site_url": "https://bmapi.020212.xyz/",
       "models": [
-        "GPT-5.5"
-      ],
-      "models_count": null,
-      "score": 31.7196,
-      "quota_score": 0.0
-    },
-    {
-      "id": "153d5e12dfe5",
-      "provider": "哈基猫API",
-      "endpoint_url": "https://hjmapi.923578.xyz/v1",
-      "backend_host": "hjmapi.923578.xyz",
-      "dedupe_key": "dom:923578.xyz",
-      "models_free": 2,
-      "best_free_model": "GPT-5.5",
-      "tier_score": 89,
-      "tier_source": "live:modelbenchmark.io",
-      "checkin_raw": "—",
-      "checkin_daily_value": 0.0,
-      "checkin_currency": "usd",
-      "checkin_usd_equiv": 0.0,
-      "checkin_confidence": "high",
-      "rate_limit_raw": "",
-      "rpm": null,
-      "rpd": null,
-      "signup_method": "email",
-      "signup_score": 0.9,
-      "status": "online",
-      "sources": [
-        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
-      ],
-      "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
-      "notes": [
-        "protocols: openai / anthropic"
-      ],
-      "below_baseline": false,
-      "corroborations": 0,
-      "site_url": "https://hjmapi.923578.xyz/register",
-      "models": [
-        "Kimi K3",
         "GPT-5.5"
       ],
       "models_count": null,
@@ -696,7 +694,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-12-05T14:55:12Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -709,14 +707,14 @@
       "quota_score": 0.0
     },
     {
-      "id": "1cc84b94f2a5",
-      "provider": "莱斯超级API",
-      "endpoint_url": "https://laisiai.tw.cpolar.io/v1",
-      "backend_host": "laisiai.tw.cpolar.io",
-      "dedupe_key": "dom:cpolar.io",
+      "id": "2c68fce290f4",
+      "provider": "Key智API",
+      "endpoint_url": "",
+      "backend_host": "",
+      "dedupe_key": "dom:aitokey.top",
       "models_free": 1,
-      "best_free_model": "GPT-5.4",
-      "tier_score": 85,
+      "best_free_model": "DeepSeek V4.1 Flash",
+      "tier_score": 84,
       "tier_source": "live:modelbenchmark.io",
       "checkin_raw": "—",
       "checkin_daily_value": 0.0,
@@ -732,19 +730,56 @@
       "sources": [
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
-      "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "first_seen": "2026-12-08T17:28:05Z",
+      "last_seen": "2026-12-08T17:28:05Z",
+      "notes": [],
+      "below_baseline": false,
+      "corroborations": 0,
+      "site_url": "https://aitokey.top",
+      "models": [
+        "DeepSeek V4.1 Flash"
+      ],
+      "models_count": null,
+      "score": 29.9376,
+      "quota_score": 0.0
+    },
+    {
+      "id": "3b91e8fe331a",
+      "provider": "OpenCSG",
+      "endpoint_url": "https://opencsg.com/aigateway/v1",
+      "backend_host": "opencsg.com",
+      "dedupe_key": "dom:opencsg.com",
+      "models_free": 1,
+      "best_free_model": "DeepSeek V4.1 Flash",
+      "tier_score": 84,
+      "tier_source": "live:modelbenchmark.io",
+      "checkin_raw": "—",
+      "checkin_daily_value": 0.0,
+      "checkin_currency": "usd",
+      "checkin_usd_equiv": 0.0,
+      "checkin_confidence": "high",
+      "rate_limit_raw": "",
+      "rpm": null,
+      "rpd": null,
+      "signup_method": "email",
+      "signup_score": 0.9,
+      "status": "online",
+      "sources": [
+        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
+      ],
+      "first_seen": "2026-12-08T17:28:05Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
-        "protocols: openai / anthropic"
+        "protocols: openai"
       ],
       "below_baseline": false,
       "corroborations": 0,
-      "site_url": "https://laisiai.tw.cpolar.io/register",
+      "site_url": "https://opencsg.com",
       "models": [
-        "GPT-5.4"
+        "DeepSeek V4.1 Flash"
       ],
       "models_count": null,
-      "score": 30.294,
+      "score": 29.9376,
       "quota_score": 0.0
     },
     {
@@ -772,7 +807,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -809,7 +844,7 @@
         "https://antseed.com"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 28,
@@ -817,16 +852,16 @@
       "models": [
         "DeepSeek V4.1 Flash",
         "Claude Sonnet 5.5",
-        "Claude Fable 5.1",
         "Claude Opus 5.5",
+        "Kimi K2.7 Code",
         "GLM-5.3-Flash",
         "GPT-6 Astra",
-        "Qwen3.6 27B",
         "GPT-6.1 Sol",
-        "Kimi K2.6",
         "Kimi K3",
         "Grok 4.7",
-        "Grok 4.5"
+        "Grok 4",
+        "GLM-5.3",
+        "GLM-5.2"
       ],
       "models_count": null,
       "score": 29.403,
@@ -857,7 +892,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -894,7 +929,7 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -933,7 +968,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -972,7 +1007,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic"
       ],
@@ -1012,7 +1047,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -1051,7 +1086,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "Linux Do 信任等级需 ≥2 方可注册"
       ],
@@ -1092,7 +1127,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "policy: 每日签到 available"
       ],
@@ -1131,7 +1166,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -1171,7 +1206,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic"
       ],
@@ -1212,7 +1247,7 @@
         "https://haha0510.github.io/llm-api-public-stations"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "policy: 每日签到 available"
       ],
@@ -1252,7 +1287,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -1293,7 +1328,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -1334,11 +1369,9 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
-        "protocols: openai",
-        "protocols: openai / anthropic",
-        "policy: 每日签到 available"
+        "protocols: openai"
       ],
       "below_baseline": false,
       "corroborations": 0,
@@ -1379,7 +1412,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -1422,7 +1455,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -1460,7 +1493,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -1499,7 +1532,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -1536,7 +1569,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -1575,7 +1608,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -1613,7 +1646,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 1,
@@ -1652,7 +1685,7 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -1690,7 +1723,7 @@
         "https://haha0510.github.io/llm-api-public-stations"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -1727,7 +1760,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -1765,7 +1798,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 3,
@@ -1804,7 +1837,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: anthropic / openai",
         "New API 中转站；Anthropic + OpenAI 兼容，Claude Code / Codex 直连；加 QQ 群解锁福利；「站内刀」为站内计价单位非美元"
@@ -1846,7 +1879,7 @@
         "https://opencheap.si"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 4,
@@ -1885,7 +1918,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -1922,7 +1955,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -1959,7 +1992,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -1996,7 +2029,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "只支持 Linux Do；信任等级需 ≥1"
       ],
@@ -2036,7 +2069,7 @@
         "https://raw.githubusercontent.com/HughPython/free-llm-api-cn/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "check-in amount ambiguous",
         "protocols: anthropic / openai",
@@ -2078,7 +2111,7 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -2115,7 +2148,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -2154,7 +2187,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -2191,7 +2224,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -2228,7 +2261,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic"
       ],
@@ -2268,7 +2301,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "policy: no 是否需要绑卡"
       ],
@@ -2308,7 +2341,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 1,
@@ -2349,7 +2382,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -2387,7 +2420,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -2425,7 +2458,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "policy: no 是否需要绑卡"
       ],
@@ -2441,31 +2474,34 @@
     },
     {
       "id": "f80042100530",
-      "provider": "NovAI（AI API Pro）",
-      "endpoint_url": "",
-      "backend_host": "",
+      "provider": "NovAI",
+      "endpoint_url": "https://aiapi-pro.com/v1",
+      "backend_host": "aiapi-pro.com",
       "dedupe_key": "dom:aiapi-pro.com",
       "models_free": 1,
       "best_free_model": "GLM 4.6",
       "tier_score": 37,
       "tier_source": "live:modelbenchmark.io",
-      "checkin_raw": "",
-      "checkin_daily_value": null,
-      "checkin_currency": "",
-      "checkin_usd_equiv": null,
-      "checkin_confidence": "none",
-      "rate_limit_raw": "",
-      "rpm": null,
-      "rpd": null,
-      "signup_method": "phone",
-      "signup_score": 0.7,
-      "status": "unknown",
+      "checkin_raw": "✅ $0",
+      "checkin_daily_value": 0.0,
+      "checkin_currency": "usd",
+      "checkin_usd_equiv": 0.0,
+      "checkin_confidence": "high",
+      "rate_limit_raw": "5 个模型永久免费：每天 10 次、每分钟 5 次，充值任意金额后这 5 个模型不限次数；109 个国产模型（DeepSeek / Qwen / GLM / Kimi / Mini",
+      "rpm": 5,
+      "rpd": 10,
+      "signup_method": "github",
+      "signup_score": 1.0,
+      "status": "online",
       "sources": [
+        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md",
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
+        "protocols: openai",
+        "policy: 每日签到 available",
         "121 个中国前沿模型聚合在一个 OpenAI 兼容端点；0% 平台加价；海外无需中国手机号/支付宝"
       ],
       "below_baseline": true,
@@ -2475,7 +2511,7 @@
         "GLM 4.6"
       ],
       "models_count": null,
-      "score": 10.2564,
+      "score": 8.3638,
       "quota_score": 0.0
     },
     {
@@ -2503,7 +2539,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic",
         "policy: 每日签到 available"
@@ -2512,7 +2548,7 @@
       "corroborations": 0,
       "site_url": "https://api.futureppo.top/register",
       "models": [],
-      "models_count": 62,
+      "models_count": 58,
       "score": 0.0,
       "quota_score": 72.0
     },
@@ -2541,7 +2577,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic",
         "policy: 每日签到 available"
@@ -2550,7 +2586,7 @@
       "corroborations": 0,
       "site_url": "https://ultrarouter.org/register",
       "models": [],
-      "models_count": 1,
+      "models_count": 2,
       "score": 0.0,
       "quota_score": 64.8
     },
@@ -2580,7 +2616,7 @@
         "https://haha0510.github.io/llm-api-public-stations"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic",
         "policy: 每日签到 available"
@@ -2589,7 +2625,7 @@
       "corroborations": 0,
       "site_url": "https://chuan.sylu.cc/register",
       "models": [],
-      "models_count": 6,
+      "models_count": 7,
       "score": 0.0,
       "quota_score": 64.8
     },
@@ -2619,7 +2655,7 @@
         "https://haha0510.github.io/llm-api-public-stations"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "check-in amount ambiguous",
         "protocols: openai / anthropic",
@@ -2658,7 +2694,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -2694,7 +2730,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "check-in amount ambiguous",
         "protocols: openai / anthropic",
@@ -2733,7 +2769,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -2768,7 +2804,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic",
         "policy: 每日签到 available"
@@ -2806,7 +2842,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -2841,7 +2877,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "check-in amount ambiguous",
         "protocols: openai / anthropic",
@@ -2881,7 +2917,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "check-in amount ambiguous",
         "邮箱注册（需验证码，支持 QQ/126/163/Gmail）；签到与邀请需加 QQ 群 1064350952 并绑定账号；支持 Anthropic + OpenAI 兼容"
@@ -2919,7 +2955,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-27T01:18:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "注册无限制"
       ],
@@ -2956,7 +2992,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -2991,7 +3027,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -3026,7 +3062,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic",
         "policy: 每日签到 available"
@@ -3035,7 +3071,7 @@
       "corroborations": 0,
       "site_url": "https://beizhi.dedyn.io/register",
       "models": [],
-      "models_count": 44,
+      "models_count": 45,
       "score": 0.0,
       "quota_score": 0.0
     },
@@ -3064,7 +3100,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -3099,11 +3135,52 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
       "site_url": "https://thefirstsnow.top/sign-up",
+      "models": [],
+      "models_count": null,
+      "score": 0.0,
+      "quota_score": 0.0
+    },
+    {
+      "id": "3a13c3b04559",
+      "provider": "YisamaAPI",
+      "endpoint_url": "https://api.yisama.asia/v1",
+      "backend_host": "",
+      "dedupe_key": "dom:yisama.asia",
+      "models_free": 0,
+      "best_free_model": "",
+      "tier_score": null,
+      "tier_source": "",
+      "checkin_raw": "✅ 金额待确认",
+      "checkin_daily_value": 1.0,
+      "checkin_currency": "usd",
+      "checkin_usd_equiv": 1.0,
+      "checkin_confidence": "high",
+      "rate_limit_raw": "",
+      "rpm": null,
+      "rpd": null,
+      "signup_method": "unknown",
+      "signup_score": 0.75,
+      "status": "online",
+      "sources": [
+        "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json",
+        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
+      ],
+      "first_seen": "2026-11-27T01:18:07Z",
+      "last_seen": "2026-12-08T17:28:05Z",
+      "notes": [
+        "共享额度先到先得、当日用完即止，并非每位用户独享固定日额度，也不是全站模型永久免费",
+        "check-in amount ambiguous",
+        "protocols: openai",
+        "policy: 每日签到 available"
+      ],
+      "below_baseline": false,
+      "corroborations": 0,
+      "site_url": "https://api.yisama.asia",
       "models": [],
       "models_count": null,
       "score": 0.0,
@@ -3134,7 +3211,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic",
         "policy: 每日签到 available"
@@ -3172,7 +3249,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "source marks this entry unverified"
       ],
@@ -3209,7 +3286,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 3,
@@ -3244,7 +3321,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -3279,7 +3356,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -3314,7 +3391,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -3349,7 +3426,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -3384,7 +3461,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -3420,7 +3497,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "policy: no 是否需要绑卡"
       ],
@@ -3459,7 +3536,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "Linux Do 信任等级需 ≥2 方可注册"
       ],
@@ -3496,7 +3573,7 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -3531,7 +3608,7 @@
         "https://raw.githubusercontent.com/HughPython/free-llm-api-cn/main/README.md"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "policy: no 是否需要绑卡"
       ],
@@ -3568,7 +3645,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -3605,7 +3682,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -3642,7 +3719,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -3679,7 +3756,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -3716,7 +3793,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -3751,7 +3828,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -3788,7 +3865,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -3825,7 +3902,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -3862,48 +3939,13 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
       "below_baseline": false,
       "corroborations": 0,
       "site_url": "https://www.apixuan.com/",
-      "models": [],
-      "models_count": null,
-      "score": 0.0,
-      "quota_score": 0.0
-    },
-    {
-      "id": "8c39db7be7ec",
-      "provider": "Arena Hero",
-      "endpoint_url": "",
-      "backend_host": "",
-      "dedupe_key": "dom:arenahero.io",
-      "models_free": 0,
-      "best_free_model": "",
-      "tier_score": null,
-      "tier_source": "",
-      "checkin_raw": "—",
-      "checkin_daily_value": 0.0,
-      "checkin_currency": "usd",
-      "checkin_usd_equiv": 0.0,
-      "checkin_confidence": "high",
-      "rate_limit_raw": "",
-      "rpm": null,
-      "rpd": null,
-      "signup_method": "unknown",
-      "signup_score": 0.75,
-      "status": "online",
-      "sources": [
-        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
-      ],
-      "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
-      "notes": [],
-      "below_baseline": false,
-      "corroborations": 0,
-      "site_url": "https://app.arenahero.io/arena",
       "models": [],
       "models_count": null,
       "score": 0.0,
@@ -3934,7 +3976,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -3969,7 +4011,7 @@
         "https://raw.githubusercontent.com/jliushi/ai-relay/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -4004,7 +4046,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -4041,7 +4083,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -4078,7 +4120,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 1,
@@ -4113,7 +4155,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -4148,7 +4190,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "注册无限制"
       ],
@@ -4185,7 +4227,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -4220,7 +4262,7 @@
         "https://haha0510.github.io/llm-api-public-stations"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -4255,7 +4297,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -4290,7 +4332,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -4328,7 +4370,7 @@
         "https://haha0510.github.io/llm-api-public-stations"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai"
       ],
@@ -4365,7 +4407,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -4402,7 +4444,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-27T01:18:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "开放注册，账号密码登录，无每日签到；「令牌」页选「claude官转」即可按量调用"
       ],
@@ -4439,7 +4481,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 1,
@@ -4475,7 +4517,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "注册无限制；Linux Do 需 ≥1 方可注册",
         "navigation entry: no quota data published"
@@ -4513,7 +4555,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -4550,7 +4592,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "OpenAI 兼容；注册后在控制台查看 API 接入地址与模型 ID"
       ],
@@ -4587,7 +4629,7 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -4622,7 +4664,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 1,
@@ -4657,7 +4699,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -4694,7 +4736,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic"
       ],
@@ -4731,7 +4773,7 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -4766,7 +4808,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -4801,7 +4843,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 1,
@@ -4836,11 +4878,48 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
       "site_url": "https://ai.skill.wales/sign-up",
+      "models": [],
+      "models_count": null,
+      "score": 0.0,
+      "quota_score": 0.0
+    },
+    {
+      "id": "722e9922298a",
+      "provider": "duzhouai.ccwu.cc",
+      "endpoint_url": "",
+      "backend_host": "",
+      "dedupe_key": "dom:ccwu.cc",
+      "models_free": 0,
+      "best_free_model": "",
+      "tier_score": null,
+      "tier_source": "",
+      "checkin_raw": "",
+      "checkin_daily_value": null,
+      "checkin_currency": "",
+      "checkin_usd_equiv": null,
+      "checkin_confidence": "none",
+      "rate_limit_raw": "",
+      "rpm": null,
+      "rpd": null,
+      "signup_method": "unknown",
+      "signup_score": 0.75,
+      "status": "unverified",
+      "sources": [
+        "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
+      ],
+      "first_seen": "2026-11-25T23:47:07Z",
+      "last_seen": "2026-12-08T17:28:05Z",
+      "notes": [
+        "navigation entry: no quota data published"
+      ],
+      "below_baseline": false,
+      "corroborations": 0,
+      "site_url": "https://duzhouai.ccwu.cc/register",
       "models": [],
       "models_count": null,
       "score": 0.0,
@@ -4871,7 +4950,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "目前只支持 yaohuo 和 github 注册"
       ],
@@ -4908,7 +4987,7 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -4943,7 +5022,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-26T16:02:25Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -4980,7 +5059,7 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -5015,7 +5094,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -5053,7 +5132,7 @@
         "https://raw.githubusercontent.com/howardpen9/awesome-ai-api-proxy/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -5088,7 +5167,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -5125,7 +5204,7 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -5160,7 +5239,7 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "check-in amount ambiguous"
       ],
@@ -5198,7 +5277,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -5235,7 +5314,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai"
       ],
@@ -5272,7 +5351,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -5309,7 +5388,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 1,
@@ -5344,7 +5423,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "支持 OIDC（NodeLoc）/ 账号密码登录；需加 QQ 群 367746547 找群主领取新人体验包"
       ],
@@ -5381,7 +5460,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -5418,7 +5497,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "check-in amount ambiguous",
         "protocols: openai / anthropic",
@@ -5457,7 +5536,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "check-in amount ambiguous",
         "protocols: openai / anthropic",
@@ -5496,7 +5575,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -5531,7 +5610,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "Linux Do 信任等级需 ≥2 方可注册"
       ],
@@ -5568,50 +5647,11 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
       "site_url": "https://huggingface.co/settings/tokens",
-      "models": [],
-      "models_count": null,
-      "score": 0.0,
-      "quota_score": 0.0
-    },
-    {
-      "id": "43a699ecc4f9",
-      "provider": "iamhc 公益站",
-      "endpoint_url": "https://api.iamhc.cn/v1",
-      "backend_host": "api.iamhc.cn",
-      "dedupe_key": "dom:iamhc.cn",
-      "models_free": 0,
-      "best_free_model": "",
-      "tier_score": null,
-      "tier_source": "",
-      "checkin_raw": "—",
-      "checkin_daily_value": 0.0,
-      "checkin_currency": "usd",
-      "checkin_usd_equiv": 0.0,
-      "checkin_confidence": "high",
-      "rate_limit_raw": "",
-      "rpm": null,
-      "rpd": null,
-      "signup_method": "email",
-      "signup_score": 0.9,
-      "status": "online",
-      "sources": [
-        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md",
-        "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
-      ],
-      "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
-      "notes": [
-        "protocols: openai",
-        "navigation entry: no quota data published"
-      ],
-      "below_baseline": false,
-      "corroborations": 0,
-      "site_url": "https://api.iamhc.cn/",
       "models": [],
       "models_count": null,
       "score": 0.0,
@@ -5642,7 +5682,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -5677,7 +5717,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -5712,7 +5752,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -5749,7 +5789,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -5786,7 +5826,7 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -5821,7 +5861,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -5858,7 +5898,7 @@
         "https://haha0510.github.io/llm-api-public-stations"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -5894,7 +5934,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -5931,7 +5971,7 @@
         "https://haha0510.github.io/llm-api-public-stations"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 1,
@@ -5966,7 +6006,7 @@
         "https://haha0510.github.io/llm-api-public-stations"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 1,
@@ -6001,13 +6041,50 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
       "site_url": "https://leonardo.ai/",
       "models": [],
       "models_count": null,
+      "score": 0.0,
+      "quota_score": 0.0
+    },
+    {
+      "id": "b7b4cef137f6",
+      "provider": "LinkAGI",
+      "endpoint_url": "https://api.linktoagi.com/v1",
+      "backend_host": "api.linktoagi.com",
+      "dedupe_key": "dom:linktoagi.com",
+      "models_free": 0,
+      "best_free_model": "",
+      "tier_score": null,
+      "tier_source": "",
+      "checkin_raw": "❌",
+      "checkin_daily_value": 0.0,
+      "checkin_currency": "usd",
+      "checkin_usd_equiv": 0.0,
+      "checkin_confidence": "high",
+      "rate_limit_raw": "",
+      "rpm": null,
+      "rpd": null,
+      "signup_method": "oauth",
+      "signup_score": 0.95,
+      "status": "online",
+      "sources": [
+        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
+      ],
+      "first_seen": "2026-12-08T17:28:05Z",
+      "last_seen": "2026-12-08T17:28:05Z",
+      "notes": [
+        "protocols: openai"
+      ],
+      "below_baseline": false,
+      "corroborations": 0,
+      "site_url": "https://api.linktoagi.com/sign-up",
+      "models": [],
+      "models_count": 40,
       "score": 0.0,
       "quota_score": 0.0
     },
@@ -6036,7 +6113,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic"
       ],
@@ -6073,7 +6150,7 @@
         "https://raw.githubusercontent.com/howardpen9/awesome-ai-api-proxy/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -6108,7 +6185,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic"
       ],
@@ -6146,7 +6223,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "统一 API 网关 + 开源应用商店；OpenAI 兼容；登录后台查看网关地址与 mat- Key"
       ],
@@ -6184,7 +6261,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -6219,7 +6296,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -6256,7 +6333,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -6294,7 +6371,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic",
         "navigation entry: no quota data published"
@@ -6332,7 +6409,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -6367,7 +6444,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -6402,7 +6479,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -6439,7 +6516,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -6452,39 +6529,37 @@
       "quota_score": 0.0
     },
     {
-      "id": "457d4ff9848b",
-      "provider": "NovAI",
-      "endpoint_url": "https://developer.amd.com.cn/radeon/api/v1",
-      "backend_host": "developer.amd.com.cn",
-      "dedupe_key": "dom:amd.com.cn",
+      "id": "b2326aabb245",
+      "provider": "NianHua",
+      "endpoint_url": "",
+      "backend_host": "",
+      "dedupe_key": "dom:makelove.cloud",
       "models_free": 0,
       "best_free_model": "",
       "tier_score": null,
       "tier_source": "",
-      "checkin_raw": "✅ $0",
-      "checkin_daily_value": 0.0,
-      "checkin_currency": "usd",
-      "checkin_usd_equiv": 0.0,
-      "checkin_confidence": "high",
-      "rate_limit_raw": "5 个模型永久免费：每天 10 次、每分钟 5 次，充值任意金额后这 5 个模型不限次数；109 个国产模型（DeepSeek / Qwen / GLM / Kimi / Mini",
-      "rpm": 5,
-      "rpd": 10,
-      "signup_method": "github",
-      "signup_score": 1.0,
-      "status": "online",
+      "checkin_raw": "",
+      "checkin_daily_value": null,
+      "checkin_currency": "",
+      "checkin_usd_equiv": null,
+      "checkin_confidence": "none",
+      "rate_limit_raw": "",
+      "rpm": null,
+      "rpd": null,
+      "signup_method": "unknown",
+      "signup_score": 0.75,
+      "status": "unverified",
       "sources": [
-        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md",
-        "https://www.china-ai-arbitrage.xyz/free-tokens"
+        "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
-        "protocols: openai",
-        "policy: 每日签到 available"
+        "navigation entry: no quota data published"
       ],
       "below_baseline": false,
       "corroborations": 0,
-      "site_url": "https://aiapi-pro.com/register",
+      "site_url": "https://newapi.makelove.cloud/register",
       "models": [],
       "models_count": null,
       "score": 0.0,
@@ -6515,7 +6590,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -6553,7 +6628,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-27T01:18:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "需进 Telegram 群 https://t.me/omniai_zh 领取邀请码；新进群无邀请码可推广截图后回群领取；账号密码登录"
       ],
@@ -6590,7 +6665,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "个人小站，限制严格：每密钥每分钟 12 次；全站免费次数共用总量；付费可选，不付费也能用免费模型"
       ],
@@ -6627,7 +6702,7 @@
         "https://raw.githubusercontent.com/HughPython/free-llm-api-cn/main/README.md"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "policy: no 是否需要绑卡"
       ],
@@ -6664,7 +6739,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -6701,7 +6776,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 4,
@@ -6736,7 +6811,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "Linux Do 信任等级需 ≥1 方可注册"
       ],
@@ -6773,7 +6848,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "不支持账号密码注册，只支持第三方注册；Linux Do 信任等级需 ≥1"
       ],
@@ -6810,13 +6885,51 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "OpenAI 兼容；需进 QQ 群 239561070"
       ],
       "below_baseline": false,
       "corroborations": 0,
       "site_url": "https://www.primerelay.online/register",
+      "models": [],
+      "models_count": null,
+      "score": 0.0,
+      "quota_score": 0.0
+    },
+    {
+      "id": "457d4ff9848b",
+      "provider": "Redapi",
+      "endpoint_url": "https://developer.amd.com.cn/radeon/api/v1",
+      "backend_host": "developer.amd.com.cn",
+      "dedupe_key": "dom:amd.com.cn",
+      "models_free": 0,
+      "best_free_model": "",
+      "tier_score": null,
+      "tier_source": "",
+      "checkin_raw": "—",
+      "checkin_daily_value": 0.0,
+      "checkin_currency": "usd",
+      "checkin_usd_equiv": 0.0,
+      "checkin_confidence": "high",
+      "rate_limit_raw": "er/llm7/)（10 次/分钟，无需注册） · [Cerebras](https://itsfree.ai/provider/cerebras/)（$5 一次性（需绑卡）） ·",
+      "rpm": 10,
+      "rpd": null,
+      "signup_method": "email",
+      "signup_score": 0.9,
+      "status": "online",
+      "sources": [
+        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md",
+        "https://www.china-ai-arbitrage.xyz/free-tokens"
+      ],
+      "first_seen": "2026-11-25T20:56:13Z",
+      "last_seen": "2026-12-08T17:28:05Z",
+      "notes": [
+        "protocols: anthropic / openai"
+      ],
+      "below_baseline": false,
+      "corroborations": 0,
+      "site_url": "https://redapi.vip/register",
       "models": [],
       "models_count": null,
       "score": 0.0,
@@ -6847,7 +6960,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -6884,7 +6997,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -6921,7 +7034,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic"
       ],
@@ -6958,7 +7071,7 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -6995,7 +7108,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 3,
@@ -7030,7 +7143,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic"
       ],
@@ -7067,7 +7180,7 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -7102,7 +7215,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -7139,7 +7252,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -7176,7 +7289,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -7214,7 +7327,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -7251,7 +7364,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-27T01:18:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "付费中转站，无长期免费模型；积分用完需充值"
       ],
@@ -7288,7 +7401,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -7323,7 +7436,7 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -7358,7 +7471,7 @@
         "https://raw.githubusercontent.com/howardpen9/awesome-ai-api-proxy/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -7394,7 +7507,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -7431,7 +7544,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -7468,7 +7581,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -7506,7 +7619,7 @@
         "https://haha0510.github.io/llm-api-public-stations"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai",
         "policy: 每日签到 available"
@@ -7544,7 +7657,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic"
       ],
@@ -7581,7 +7694,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -7616,7 +7729,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -7653,7 +7766,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 3,
@@ -7688,7 +7801,7 @@
         "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -7723,11 +7836,46 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
       "site_url": "https://console.x.ai",
+      "models": [],
+      "models_count": null,
+      "score": 0.0,
+      "quota_score": 0.0
+    },
+    {
+      "id": "4bcde7b2a724",
+      "provider": "xxzl 公益站",
+      "endpoint_url": "",
+      "backend_host": "",
+      "dedupe_key": "dom:1tim.com",
+      "models_free": 0,
+      "best_free_model": "",
+      "tier_score": null,
+      "tier_source": "",
+      "checkin_raw": "",
+      "checkin_daily_value": null,
+      "checkin_currency": "",
+      "checkin_usd_equiv": null,
+      "checkin_confidence": "none",
+      "rate_limit_raw": "",
+      "rpm": null,
+      "rpd": null,
+      "signup_method": "github",
+      "signup_score": 1.0,
+      "status": "unknown",
+      "sources": [
+        "https://ytzzjx.github.io/topics/daily-checkin"
+      ],
+      "first_seen": "2026-11-25T20:56:13Z",
+      "last_seen": "2026-12-08T17:28:05Z",
+      "notes": [],
+      "below_baseline": false,
+      "corroborations": 0,
+      "site_url": "https://ai.1tim.com/sign-up",
       "models": [],
       "models_count": null,
       "score": 0.0,
@@ -7758,50 +7906,13 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "source marks this entry unverified"
       ],
       "below_baseline": false,
       "corroborations": 0,
       "site_url": "https://ai.yezi.help:2053/register?lottery_invite=b298cb1d22459ccfb2bbaddd218cb115f32605e9592f5b5275c5fa50f7da1207",
-      "models": [],
-      "models_count": null,
-      "score": 0.0,
-      "quota_score": 0.0
-    },
-    {
-      "id": "3a13c3b04559",
-      "provider": "YisamaAPI",
-      "endpoint_url": "",
-      "backend_host": "",
-      "dedupe_key": "dom:yisama.asia",
-      "models_free": 0,
-      "best_free_model": "",
-      "tier_score": null,
-      "tier_source": "",
-      "checkin_raw": "",
-      "checkin_daily_value": null,
-      "checkin_currency": "",
-      "checkin_usd_equiv": null,
-      "checkin_confidence": "none",
-      "rate_limit_raw": "",
-      "rpm": null,
-      "rpd": null,
-      "signup_method": "unknown",
-      "signup_score": 0.75,
-      "status": "unknown",
-      "sources": [
-        "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
-      ],
-      "first_seen": "2026-11-27T01:18:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
-      "notes": [
-        "共享额度先到先得、当日用完即止，并非每位用户独享固定日额度，也不是全站模型永久免费"
-      ],
-      "below_baseline": false,
-      "corroborations": 0,
-      "site_url": "https://api.yisama.asia",
       "models": [],
       "models_count": null,
       "score": 0.0,
@@ -7832,7 +7943,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -7867,7 +7978,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -7904,7 +8015,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -7941,7 +8052,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -7978,7 +8089,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic"
       ],
@@ -8015,13 +8126,50 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
       "below_baseline": false,
       "corroborations": 0,
       "site_url": "https://api.bybing.cc/register",
+      "models": [],
+      "models_count": null,
+      "score": 0.0,
+      "quota_score": 0.0
+    },
+    {
+      "id": "43ce9d39c9cd",
+      "provider": "北洛API",
+      "endpoint_url": "https://beiluoxi.xyz/v1",
+      "backend_host": "beiluoxi.xyz",
+      "dedupe_key": "dom:beiluoxi.xyz",
+      "models_free": 0,
+      "best_free_model": "",
+      "tier_score": null,
+      "tier_source": "",
+      "checkin_raw": "—",
+      "checkin_daily_value": 0.0,
+      "checkin_currency": "usd",
+      "checkin_usd_equiv": 0.0,
+      "checkin_confidence": "high",
+      "rate_limit_raw": "",
+      "rpm": null,
+      "rpd": null,
+      "signup_method": "unknown",
+      "signup_score": 0.75,
+      "status": "online",
+      "sources": [
+        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
+      ],
+      "first_seen": "2026-12-08T17:28:05Z",
+      "last_seen": "2026-12-08T17:28:05Z",
+      "notes": [
+        "protocols: openai / anthropic"
+      ],
+      "below_baseline": false,
+      "corroborations": 2,
+      "site_url": "https://beiluoxi.xyz/",
       "models": [],
       "models_count": null,
       "score": 0.0,
@@ -8052,7 +8200,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -8091,7 +8239,7 @@
         "https://haha0510.github.io/llm-api-public-stations"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "注册无限制",
         "check-in amount ambiguous",
@@ -8131,7 +8279,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai"
       ],
@@ -8168,7 +8316,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -8205,7 +8353,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-12-03T19:11:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -8242,7 +8390,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 3,
@@ -8277,7 +8425,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -8312,7 +8460,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -8349,7 +8497,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -8386,13 +8534,50 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "注册无限制"
       ],
       "below_baseline": false,
       "corroborations": 0,
       "site_url": "https://kuaipao.ai/register",
+      "models": [],
+      "models_count": null,
+      "score": 0.0,
+      "quota_score": 0.0
+    },
+    {
+      "id": "2cbf814c4d96",
+      "provider": "星河AI-key",
+      "endpoint_url": "https://key.x-dun.com/v1",
+      "backend_host": "key.x-dun.com",
+      "dedupe_key": "dom:x-dun.com",
+      "models_free": 0,
+      "best_free_model": "",
+      "tier_score": null,
+      "tier_source": "",
+      "checkin_raw": "—",
+      "checkin_daily_value": 0.0,
+      "checkin_currency": "usd",
+      "checkin_usd_equiv": 0.0,
+      "checkin_confidence": "high",
+      "rate_limit_raw": "",
+      "rpm": null,
+      "rpd": null,
+      "signup_method": "email",
+      "signup_score": 0.9,
+      "status": "online",
+      "sources": [
+        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
+      ],
+      "first_seen": "2026-12-08T17:28:05Z",
+      "last_seen": "2026-12-08T17:28:05Z",
+      "notes": [
+        "protocols: openai"
+      ],
+      "below_baseline": false,
+      "corroborations": 0,
+      "site_url": "https://key.x-dun.com/register",
       "models": [],
       "models_count": null,
       "score": 0.0,
@@ -8424,7 +8609,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "需 Telegram 账号；在 @xingchi66bot 内点 Start 按提示注册，接入地址与 Key 在机器人内查看",
         "navigation entry: no quota data published"
@@ -8462,7 +8647,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "Linux Do 信任等级需 ≥1 方可注册"
       ],
@@ -8499,7 +8684,7 @@
         "https://raw.githubusercontent.com/ULing19/sub2api-price-monitor/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -8534,7 +8719,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -8571,51 +8756,13 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
       "below_baseline": false,
       "corroborations": 0,
       "site_url": "https://shuita.xyz/",
-      "models": [],
-      "models_count": null,
-      "score": 0.0,
-      "quota_score": 0.0
-    },
-    {
-      "id": "722e9922298a",
-      "provider": "渡舟AI",
-      "endpoint_url": "",
-      "backend_host": "",
-      "dedupe_key": "dom:ccwu.cc",
-      "models_free": 0,
-      "best_free_model": "",
-      "tier_score": null,
-      "tier_source": "",
-      "checkin_raw": "",
-      "checkin_daily_value": null,
-      "checkin_currency": "",
-      "checkin_usd_equiv": null,
-      "checkin_confidence": "none",
-      "rate_limit_raw": "",
-      "rpm": null,
-      "rpd": null,
-      "signup_method": "invite",
-      "signup_score": 0.8,
-      "status": "unknown",
-      "sources": [
-        "https://ytzzjx.github.io/topics/daily-checkin",
-        "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
-      ],
-      "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
-      "notes": [
-        "navigation entry: no quota data published"
-      ],
-      "below_baseline": false,
-      "corroborations": 0,
-      "site_url": "https://duzhouai.ccwu.cc/register",
       "models": [],
       "models_count": null,
       "score": 0.0,
@@ -8647,7 +8794,7 @@
         "https://haha0510.github.io/llm-api-public-stations"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic"
       ],
@@ -8684,7 +8831,7 @@
         "https://ytzzjx.github.io/topics/daily-checkin"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 2,
@@ -8719,7 +8866,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -8756,7 +8903,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -8794,7 +8941,7 @@
         "https://www.china-ai-arbitrage.xyz/free-tokens"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "policy: no 是否需要绑卡"
       ],
@@ -8831,7 +8978,7 @@
         "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "OpenAI 兼容 · 按量付费；官方折扣渠道，一个 Key 全网调用"
       ],
@@ -8868,7 +9015,7 @@
         "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "navigation entry: no quota data published"
       ],
@@ -8906,7 +9053,7 @@
         "https://raw.githubusercontent.com/HughPython/free-llm-api-cn/main/README.md"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "注册无限制",
         "policy: no 是否需要绑卡"
@@ -8944,7 +9091,7 @@
         "https://raw.githubusercontent.com/HughPython/free-llm-api-cn/main/README.md"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "policy: no 是否需要绑卡"
       ],
@@ -8981,7 +9128,7 @@
         "https://haha0510.github.io/llm-api-public-stations"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [],
       "below_baseline": false,
       "corroborations": 0,
@@ -9016,7 +9163,7 @@
         "https://raw.githubusercontent.com/HughPython/free-llm-api-cn/main/README.md"
       ],
       "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "policy: 是否需要绑卡 required"
       ],
@@ -9054,7 +9201,7 @@
         "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic",
         "navigation entry: no quota data published"
@@ -9064,41 +9211,6 @@
       "site_url": "https://api.aisz.mom/register",
       "models": [],
       "models_count": 28,
-      "score": 0.0,
-      "quota_score": 0.0
-    },
-    {
-      "id": "165983d77517",
-      "provider": "风辞云",
-      "endpoint_url": "",
-      "backend_host": "",
-      "dedupe_key": "dom:xydaim.cn",
-      "models_free": 0,
-      "best_free_model": "",
-      "tier_score": null,
-      "tier_source": "",
-      "checkin_raw": "",
-      "checkin_daily_value": null,
-      "checkin_currency": "",
-      "checkin_usd_equiv": null,
-      "checkin_confidence": "none",
-      "rate_limit_raw": "",
-      "rpm": null,
-      "rpd": null,
-      "signup_method": "email",
-      "signup_score": 0.9,
-      "status": "unknown",
-      "sources": [
-        "https://ytzzjx.github.io/topics/daily-checkin"
-      ],
-      "first_seen": "2026-11-25T23:47:07Z",
-      "last_seen": "2026-12-08T05:54:30Z",
-      "notes": [],
-      "below_baseline": false,
-      "corroborations": 0,
-      "site_url": "https://ezch.xydaim.cn/register",
-      "models": [],
-      "models_count": null,
       "score": 0.0,
       "quota_score": 0.0
     },
@@ -9127,7 +9239,7 @@
         "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
       ],
       "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
+      "last_seen": "2026-12-08T17:28:05Z",
       "notes": [
         "protocols: openai / anthropic"
       ],
@@ -9140,241 +9252,5 @@
       "quota_score": 0.0
     }
   ],
-  "offline": [
-    {
-      "id": "479559825b78",
-      "provider": "Conduit",
-      "endpoint_url": "https://conduit.ozdoev.net/v1",
-      "backend_host": "conduit.ozdoev.net",
-      "dedupe_key": "dom:ozdoev.net",
-      "models_free": 4,
-      "best_free_model": "Claude Fable 5",
-      "tier_score": 98,
-      "tier_source": "live:modelbenchmark.io",
-      "checkin_raw": "—",
-      "checkin_daily_value": 0.0,
-      "checkin_currency": "usd",
-      "checkin_usd_equiv": 0.0,
-      "checkin_confidence": "high",
-      "rate_limit_raw": "",
-      "rpm": null,
-      "rpd": null,
-      "signup_method": "unknown",
-      "signup_score": 0.75,
-      "status": "offline",
-      "sources": [
-        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
-      ],
-      "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
-      "notes": [
-        "protocols: openai / anthropic"
-      ],
-      "below_baseline": false,
-      "corroborations": 0,
-      "site_url": "https://t.me/conduitoff_bot?start=ref_6939669896",
-      "models": [
-        "Claude Fable 5",
-        "MiniMax M3",
-        "GPT-5.6 Sol",
-        "GPT 5"
-      ],
-      "models_count": null,
-      "score": 29.106,
-      "quota_score": 0.0
-    },
-    {
-      "id": "b2326aabb245",
-      "provider": "年华 API",
-      "endpoint_url": "https://newapi.makelove.cloud/v1",
-      "backend_host": "newapi.makelove.cloud",
-      "dedupe_key": "dom:makelove.cloud",
-      "models_free": 0,
-      "best_free_model": "",
-      "tier_score": null,
-      "tier_source": "",
-      "checkin_raw": "✅ $2",
-      "checkin_daily_value": 2.0,
-      "checkin_currency": "usd",
-      "checkin_usd_equiv": 2.0,
-      "checkin_confidence": "high",
-      "rate_limit_raw": "",
-      "rpm": null,
-      "rpd": null,
-      "signup_method": "email",
-      "signup_score": 0.9,
-      "status": "offline",
-      "sources": [
-        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md",
-        "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md"
-      ],
-      "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
-      "notes": [
-        "protocols: openai / anthropic",
-        "policy: 每日签到 available"
-      ],
-      "below_baseline": false,
-      "corroborations": 0,
-      "site_url": "https://newapi.makelove.cloud/register",
-      "models": [],
-      "models_count": null,
-      "score": 0.0,
-      "quota_score": 39.73
-    },
-    {
-      "id": "6319b8bfc0af",
-      "provider": "小米 MiMo 公益站",
-      "endpoint_url": "https://fufu.iqach.top/v1",
-      "backend_host": "fufu.iqach.top",
-      "dedupe_key": "dom:iqach.top",
-      "models_free": 0,
-      "best_free_model": "",
-      "tier_score": null,
-      "tier_source": "",
-      "checkin_raw": "—",
-      "checkin_daily_value": 0.0,
-      "checkin_currency": "usd",
-      "checkin_usd_equiv": 0.0,
-      "checkin_confidence": "high",
-      "rate_limit_raw": "",
-      "rpm": null,
-      "rpd": null,
-      "signup_method": "oauth",
-      "signup_score": 0.95,
-      "status": "offline",
-      "sources": [
-        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
-      ],
-      "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
-      "notes": [
-        "protocols: openai / anthropic"
-      ],
-      "below_baseline": false,
-      "corroborations": 0,
-      "site_url": "https://fufu.iqach.top/",
-      "models": [],
-      "models_count": null,
-      "score": 0.0,
-      "quota_score": 0.0
-    },
-    {
-      "id": "4bcde7b2a724",
-      "provider": "xxzl 公益站",
-      "endpoint_url": "https://ai.1tim.com/v1",
-      "backend_host": "ai.1tim.com",
-      "dedupe_key": "dom:1tim.com",
-      "models_free": 0,
-      "best_free_model": "",
-      "tier_score": null,
-      "tier_source": "",
-      "checkin_raw": "✅ $3",
-      "checkin_daily_value": 3.0,
-      "checkin_currency": "usd",
-      "checkin_usd_equiv": 3.0,
-      "checkin_confidence": "high",
-      "rate_limit_raw": "",
-      "rpm": null,
-      "rpd": null,
-      "signup_method": "github",
-      "signup_score": 1.0,
-      "status": "offline",
-      "sources": [
-        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md",
-        "https://ytzzjx.github.io/topics/daily-checkin"
-      ],
-      "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
-      "notes": [
-        "protocols: openai / anthropic",
-        "policy: 每日签到 available"
-      ],
-      "below_baseline": false,
-      "corroborations": 0,
-      "site_url": "https://ai.1tim.com/register",
-      "models": [],
-      "models_count": 6,
-      "score": 0.0,
-      "quota_score": 50.14
-    },
-    {
-      "id": "f98877faa04a",
-      "provider": "100xLabs",
-      "endpoint_url": "",
-      "backend_host": "",
-      "dedupe_key": "dom:100xlabs.space",
-      "models_free": 1,
-      "best_free_model": "Claude Opus 4.6",
-      "tier_score": 65,
-      "tier_source": "live:modelbenchmark.io",
-      "checkin_raw": "✅ $200",
-      "checkin_daily_value": 200.0,
-      "checkin_currency": "usd",
-      "checkin_usd_equiv": 200.0,
-      "checkin_confidence": "medium",
-      "rate_limit_raw": "",
-      "rpm": null,
-      "rpd": null,
-      "signup_method": "github",
-      "signup_score": 1.0,
-      "status": "offline",
-      "sources": [
-        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
-      ],
-      "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
-      "notes": [
-        "protocols: anthropic",
-        "policy: 每日签到 available"
-      ],
-      "below_baseline": false,
-      "corroborations": 0,
-      "site_url": "https://sub.100xlabs.space/",
-      "models": [
-        "Claude Opus 4.6"
-      ],
-      "models_count": null,
-      "score": 46.8,
-      "quota_score": 72.0
-    },
-    {
-      "id": "e5cd6c35c181",
-      "provider": "BudsAI",
-      "endpoint_url": "https://apichat.budsin.dev/v1",
-      "backend_host": "apichat.budsin.dev",
-      "dedupe_key": "dom:budsin.dev",
-      "models_free": 0,
-      "best_free_model": "",
-      "tier_score": null,
-      "tier_source": "",
-      "checkin_raw": "✅ $4",
-      "checkin_daily_value": 4.0,
-      "checkin_currency": "usd",
-      "checkin_usd_equiv": 4.0,
-      "checkin_confidence": "high",
-      "rate_limit_raw": "限 15 次/小时、60 次/天，与额度分开计 **注册与领取政策** - 注册方式：邮箱 + 密码 - 未登记额外注册门槛；这不代表站点一定没有账号年龄、实名、人机验证或地区",
-      "rpm": null,
-      "rpd": 60,
-      "signup_method": "email",
-      "signup_score": 0.9,
-      "status": "offline",
-      "sources": [
-        "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md"
-      ],
-      "first_seen": "2026-11-25T20:56:13Z",
-      "last_seen": "2026-12-08T05:54:30Z",
-      "notes": [
-        "protocols: openai / anthropic",
-        "policy: 每日签到 available"
-      ],
-      "below_baseline": false,
-      "corroborations": 0,
-      "site_url": "https://apichat.budsin.dev/register",
-      "models": [],
-      "models_count": null,
-      "score": 0.0,
-      "quota_score": 49.48
-    }
-  ]
+  "offline": []
 }
