@@ -1,6 +1,6 @@
 # Free LLM API leaderboard
 
-Auto-generated 2026-12-07T17:55:10Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
+Auto-generated 2026-12-08T05:54:30Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
 
 **60** ranked providers · **26** more with quota but no verified model tier · **156** unverified entries · baseline = MiniMax M3.1 Flash (p50).
 

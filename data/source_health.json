@@ -1,315 +1,185 @@
 {
-  "generated_at": "2026-12-07T17:55:09Z",
+  "generated_at": "2026-12-08T05:54:29Z",
   "sources": [
-    {
-      "url": "https://openrouter.ai/api/v1/models",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 920342,
-      "elapsed": 0.07,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 11827,
-      "elapsed": 0.06,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://raw.githubusercontent.com/jliushi/ai-relay/main/README.md",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 4703,
-      "elapsed": 0.06,
-      "cache": "miss",
-      "notes": []
-    },
     {
       "url": "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 75245,
-      "elapsed": 0.1,
-      "cache": "miss",
-      "notes": []
+      "bytes": 138914,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:55Z"
     },
     {
       "url": "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 7265,
-      "elapsed": 0.11,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://raw.githubusercontent.com/posstos/ai-relay-welfare/main/README.md",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 11042,
-      "elapsed": 0.09,
-      "cache": "miss",
-      "notes": []
+      "bytes": 7285,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:55Z"
     },
     {
       "url": "https://www.china-ai-arbitrage.xyz/free-tokens",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 202437,
-      "elapsed": 0.17,
-      "cache": "miss",
-      "notes": []
+      "bytes": 202905,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:55Z"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jliushi/ai-relay/main/README.md",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 8461,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:55Z"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/posstos/ai-relay-welfare/main/README.md",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 15555,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:55Z"
     },
     {
       "url": "https://raw.githubusercontent.com/Q-shuang-dot/ai-coding-welfare/main/README.md",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 66024,
-      "elapsed": 0.09,
-      "cache": "miss",
-      "notes": []
+      "bytes": 99904,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:55Z"
     },
     {
       "url": "https://raw.githubusercontent.com/ULing19/sub2api-price-monitor/main/README.md",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 6682,
-      "elapsed": 0.1,
-      "cache": "miss",
-      "notes": []
+      "bytes": 14432,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:55Z"
     },
     {
       "url": "https://raw.githubusercontent.com/howardpen9/awesome-ai-api-proxy/main/README.md",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 35330,
-      "elapsed": 0.06,
-      "cache": "miss",
-      "notes": []
+      "bytes": 35844,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:55Z"
     },
     {
       "url": "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 6470,
-      "elapsed": 0.06,
-      "cache": "miss",
-      "notes": []
+      "bytes": 10032,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:55Z"
     },
     {
       "url": "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 7304,
-      "elapsed": 0.06,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://apitokennav.com",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 148295,
-      "elapsed": 0.19,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://www.apizdm.com",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 52367,
-      "elapsed": 0.45,
-      "cache": "miss",
-      "notes": []
+      "bytes": 10880,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:55Z"
     },
     {
       "url": "https://www.eggstriker.com/ai-api",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 218530,
-      "elapsed": 1.42,
-      "cache": "miss",
-      "notes": []
+      "bytes": 247805,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:56Z"
     },
     {
       "url": "https://apiranking.com",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 670376,
-      "elapsed": 1.42,
-      "cache": "miss",
-      "notes": []
+      "bytes": 727990,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:56Z"
+    },
+    {
+      "url": "https://apitokennav.com",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 156740,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:55Z"
+    },
+    {
+      "url": "https://www.apizdm.com",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 56217,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:55Z"
     },
     {
       "url": "https://www.openprice.cc",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 91739,
-      "elapsed": 1.24,
-      "cache": "miss",
-      "notes": []
+      "bytes": 101680,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:56Z"
     },
     {
       "url": "https://www.cocoloop.cn",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 321582,
-      "elapsed": 1.18,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://www.hvoyai.com/en/leaderboard/opus55",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 282120,
-      "elapsed": 0.4,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://priceai.cc",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 114075,
-      "elapsed": 1.48,
-      "cache": "miss",
-      "notes": []
+      "bytes": 338367,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:56Z"
     },
     {
       "url": "https://getcheapai.com",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 316542,
-      "elapsed": 1.56,
-      "cache": "miss",
-      "notes": []
+      "bytes": 316693,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:58Z"
     },
     {
-      "url": "https://freellm.net",
+      "url": "https://priceai.cc",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 173556,
-      "elapsed": 0.2,
-      "cache": "miss",
-      "notes": []
+      "bytes": 121483,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:58Z"
     },
     {
-      "url": "https://modelbenchmark.io/leaderboard",
+      "url": "https://grandet.ai",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 167640,
-      "elapsed": 0.6,
-      "cache": "miss",
-      "notes": []
+      "bytes": 35051,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:09Z"
     },
     {
-      "url": "https://qubax.ai/models",
+      "url": "https://www.hvoyai.com/en/leaderboard/opus55",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 361061,
-      "elapsed": 0.38,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://opencheap.si",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 298303,
-      "elapsed": 0.19,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://opencheap.si/models",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 1013795,
-      "elapsed": 0.23,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://api.chat/models/resellers",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 4986454,
-      "elapsed": 0.72,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://compute.sinanlab.com/en/rank",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 114667,
-      "elapsed": 0.22,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://www.aiapipk.com/directory",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 217420,
-      "elapsed": 1.6,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://antseed.com",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 190714,
-      "elapsed": 0.24,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://antseedstats.com/network",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 3654983,
-      "elapsed": 1.4,
-      "cache": "miss",
-      "notes": []
+      "bytes": 283633,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:57Z"
     },
     {
       "url": "https://linux.do/t/topic/3105499/19",
@@ -317,153 +187,233 @@
       "tool": "obscura",
       "status": 200,
       "bytes": 8177,
-      "elapsed": 5.12,
-      "cache": "miss",
-      "notes": [
-        "relay: relay not configured"
-      ]
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:02Z"
     },
     {
-      "url": "https://raw.githubusercontent.com/mn-api/awesome-ai-proxy/main/README.md",
+      "url": "https://modelbenchmark.io/leaderboard",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 4083,
-      "elapsed": 0.09,
-      "cache": "miss",
-      "notes": []
+      "bytes": 167844,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:58Z"
     },
     {
-      "url": "https://raw.githubusercontent.com/hanzohanzhe/Grandet/main/README.md",
+      "url": "https://freellm.net",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 14398,
-      "elapsed": 0.07,
-      "cache": "miss",
-      "notes": []
+      "bytes": 173703,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:58Z"
     },
     {
-      "url": "https://raw.githubusercontent.com/bnlbnf/relaywatch/main/README.md",
+      "url": "https://openrouter.ai/api/v1/models",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 6198,
-      "elapsed": 0.07,
-      "cache": "miss",
-      "notes": []
+      "bytes": 920481,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:54Z"
     },
     {
-      "url": "https://raw.githubusercontent.com/Chenking-maker/api-rank/master/README.md",
+      "url": "https://qubax.ai/models",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 18383,
-      "elapsed": 0.09,
-      "cache": "miss",
-      "notes": []
+      "bytes": 361141,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:58Z"
     },
     {
-      "url": "https://raw.githubusercontent.com/HughPython/free-llm-api-cn/main/README.md",
+      "url": "https://opencheap.si",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 5581,
-      "elapsed": 0.07,
-      "cache": "miss",
-      "notes": []
+      "bytes": 298419,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:58Z"
     },
     {
-      "url": "https://liumowan.github.io/Free-API",
+      "url": "https://opencheap.si/models",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 11798,
-      "elapsed": 0.09,
-      "cache": "miss",
-      "notes": []
+      "bytes": 1014505,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:59Z"
     },
     {
-      "url": "https://haha0510.github.io/llm-api-public-stations",
+      "url": "https://www.aiapipk.com/directory",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 25541,
-      "elapsed": 0.09,
-      "cache": "miss",
-      "notes": []
+      "bytes": 229402,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:00Z"
     },
     {
-      "url": "https://ytzzjx.github.io/topics/daily-checkin",
+      "url": "https://api.chat/models/resellers",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 154462,
-      "elapsed": 0.29,
-      "cache": "miss",
-      "notes": []
+      "bytes": 4986463,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:00Z"
     },
     {
-      "url": "https://www.getcheapai.com/model?sort=input",
+      "url": "https://compute.sinanlab.com/en/rank",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 244671,
-      "elapsed": 0.87,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://www.cocoloop.cn/t/topic/22317",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 184817,
-      "elapsed": 1.17,
-      "cache": "miss",
-      "notes": []
+      "bytes": 115616,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:00Z"
     },
     {
       "url": "https://tools.launchllama.co/products/opencheap",
       "ok": true,
       "tool": "obscura",
       "status": 200,
-      "bytes": 160870,
-      "elapsed": 4.23,
-      "cache": "miss",
-      "notes": [
-        "relay: relay not configured"
-      ]
+      "bytes": 160956,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:04Z"
     },
     {
-      "url": "https://agentrouter.org",
+      "url": "https://antseed.com",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 16011,
-      "elapsed": 0.82,
-      "cache": "miss",
-      "notes": []
+      "bytes": 191073,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:00Z"
+    },
+    {
+      "url": "https://antseedstats.com/network",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 3657888,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:02Z"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mn-api/awesome-ai-proxy/main/README.md",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 4795,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:02Z"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hanzohanzhe/Grandet/main/README.md",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 14458,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:02Z"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/bnlbnf/relaywatch/main/README.md",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 9484,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:02Z"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Chenking-maker/api-rank/master/README.md",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 27818,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:02Z"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/HughPython/free-llm-api-cn/main/README.md",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 9435,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:02Z"
+    },
+    {
+      "url": "https://liumowan.github.io/Free-API",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 12624,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:02Z"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/liumowan/Free-API/main/data/stations.json",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 14424,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:54:54Z"
+    },
+    {
+      "url": "https://ytzzjx.github.io/topics/daily-checkin",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 220911,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:02Z"
+    },
+    {
+      "url": "https://haha0510.github.io/llm-api-public-stations",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 40965,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:02Z"
+    },
+    {
+      "url": "https://www.cocoloop.cn/t/topic/22317",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 195187,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:03Z"
+    },
+    {
+      "url": "https://www.getcheapai.com/model?sort=input",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 244707,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:03Z"
     },
     {
       "url": "https://apiranking.com/?bench=claude&category=all&model=grok&sort=score",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 349717,
-      "elapsed": 1.58,
-      "cache": "miss",
-      "notes": []
+      "bytes": 395150,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:05Z"
     },
     {
-      "url": "https://grandet.ai",
+      "url": "https://agentrouter.org",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 34850,
-      "elapsed": 13.02,
-      "cache": "miss",
-      "notes": []
+      "bytes": 16125,
+      "cache": "hit",
+      "fetched_at": "2026-12-07T17:55:04Z"
     }
   ]
 }
