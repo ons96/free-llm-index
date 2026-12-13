@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T21:17:28Z",
+  "generated_at": "2026-12-13T20:38:23Z",
   "sources": [
     {
       "url": "https://openrouter.ai/api/v1/models",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 927549,
-      "elapsed": 0.05,
+      "bytes": 928221,
+      "elapsed": 0.04,
       "cache": "miss",
       "notes": []
     },
@@ -17,7 +17,7 @@
       "tool": "curl_cffi:chrome",
       "status": 200,
       "bytes": 11827,
-      "elapsed": 0.11,
+      "elapsed": 0.07,
       "cache": "miss",
       "notes": []
     },
@@ -27,7 +27,17 @@
       "tool": "curl_cffi:chrome",
       "status": 200,
       "bytes": 202437,
-      "elapsed": 0.1,
+      "elapsed": 0.08,
+      "cache": "miss",
+      "notes": []
+    },
+    {
+      "url": "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 7265,
+      "elapsed": 0.12,
       "cache": "miss",
       "notes": []
     },
@@ -36,7 +46,7 @@
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 71484,
+      "bytes": 71485,
       "elapsed": 0.13,
       "cache": "miss",
       "notes": []
@@ -48,16 +58,6 @@
       "status": 200,
       "bytes": 5185,
       "elapsed": 0.14,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 7265,
-      "elapsed": 0.17,
       "cache": "miss",
       "notes": []
     },
@@ -76,8 +76,8 @@
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 67176,
-      "elapsed": 0.12,
+      "bytes": 67078,
+      "elapsed": 0.13,
       "cache": "miss",
       "notes": []
     },
@@ -92,22 +92,22 @@
       "notes": []
     },
     {
-      "url": "https://raw.githubusercontent.com/ULing19/sub2api-price-monitor/main/README.md",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 6682,
-      "elapsed": 0.17,
-      "cache": "miss",
-      "notes": []
-    },
-    {
       "url": "https://raw.githubusercontent.com/waw666waw666/awesome-ai-relay-and-cards/main/README.md",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
       "bytes": 6716,
-      "elapsed": 0.12,
+      "elapsed": 0.11,
+      "cache": "miss",
+      "notes": []
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ULing19/sub2api-price-monitor/main/README.md",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 6682,
+      "elapsed": 0.19,
       "cache": "miss",
       "notes": []
     },
@@ -127,7 +127,7 @@
       "tool": "curl_cffi:chrome",
       "status": 200,
       "bytes": 148295,
-      "elapsed": 0.12,
+      "elapsed": 0.14,
       "cache": "miss",
       "notes": []
     },
@@ -137,7 +137,7 @@
       "tool": "curl_cffi:chrome",
       "status": 200,
       "bytes": 218530,
-      "elapsed": 0.21,
+      "elapsed": 0.22,
       "cache": "miss",
       "notes": []
     },
@@ -146,28 +146,8 @@
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 52476,
-      "elapsed": 0.25,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://www.openprice.cc",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 121610,
-      "elapsed": 0.5,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://priceai.cc",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 113883,
-      "elapsed": 0.1,
+      "bytes": 55440,
+      "elapsed": 0.29,
       "cache": "miss",
       "notes": []
     },
@@ -176,8 +156,18 @@
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 660483,
-      "elapsed": 0.83,
+      "bytes": 660393,
+      "elapsed": 0.84,
+      "cache": "miss",
+      "notes": []
+    },
+    {
+      "url": "https://www.openprice.cc",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 121654,
+      "elapsed": 0.74,
       "cache": "miss",
       "notes": []
     },
@@ -187,17 +177,7 @@
       "tool": "curl_cffi:chrome",
       "status": 200,
       "bytes": 31142,
-      "elapsed": 0.09,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://www.hvoyai.com/en/leaderboard/opus55",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 277455,
-      "elapsed": 0.28,
+      "elapsed": 0.05,
       "cache": "miss",
       "notes": []
     },
@@ -206,18 +186,28 @@
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 320001,
-      "elapsed": 1.44,
+      "bytes": 305934,
+      "elapsed": 0.82,
       "cache": "miss",
       "notes": []
     },
     {
-      "url": "https://modelbenchmark.io/leaderboard",
+      "url": "https://priceai.cc",
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 167623,
-      "elapsed": 0.56,
+      "bytes": 113883,
+      "elapsed": 0.33,
+      "cache": "miss",
+      "notes": []
+    },
+    {
+      "url": "https://www.hvoyai.com/en/leaderboard/opus55",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 293338,
+      "elapsed": 0.28,
       "cache": "miss",
       "notes": []
     },
@@ -226,8 +216,8 @@
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 321873,
-      "elapsed": 1.45,
+      "bytes": 331781,
+      "elapsed": 0.94,
       "cache": "miss",
       "notes": []
     },
@@ -236,28 +226,8 @@
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 174428,
-      "elapsed": 0.16,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://opencheap.si",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 360848,
-      "elapsed": 0.32,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://opencheap.si/models",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 1046347,
-      "elapsed": 0.34,
+      "bytes": 175894,
+      "elapsed": 0.12,
       "cache": "miss",
       "notes": []
     },
@@ -266,8 +236,38 @@
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 386718,
-      "elapsed": 0.54,
+      "bytes": 385645,
+      "elapsed": 0.31,
+      "cache": "miss",
+      "notes": []
+    },
+    {
+      "url": "https://modelbenchmark.io/leaderboard",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 167604,
+      "elapsed": 0.5,
+      "cache": "miss",
+      "notes": []
+    },
+    {
+      "url": "https://opencheap.si",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 361551,
+      "elapsed": 0.33,
+      "cache": "miss",
+      "notes": []
+    },
+    {
+      "url": "https://opencheap.si/models",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 1061846,
+      "elapsed": 0.27,
       "cache": "miss",
       "notes": []
     },
@@ -276,8 +276,18 @@
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 111285,
-      "elapsed": 0.12,
+      "bytes": 115343,
+      "elapsed": 0.18,
+      "cache": "miss",
+      "notes": []
+    },
+    {
+      "url": "https://www.aiapipk.com/directory",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 219280,
+      "elapsed": 0.73,
       "cache": "miss",
       "notes": []
     },
@@ -287,17 +297,7 @@
       "tool": "curl_cffi:chrome",
       "status": 200,
       "bytes": 4986454,
-      "elapsed": 0.44,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://tools.launchllama.co/products/opencheap",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 52524,
-      "elapsed": 0.54,
+      "elapsed": 0.59,
       "cache": "miss",
       "notes": []
     },
@@ -306,8 +306,8 @@
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 191589,
-      "elapsed": 0.2,
+      "bytes": 191789,
+      "elapsed": 0.23,
       "cache": "miss",
       "notes": []
     },
@@ -317,7 +317,7 @@
       "tool": "curl_cffi:chrome",
       "status": 200,
       "bytes": 11309,
-      "elapsed": 0.13,
+      "elapsed": 0.11,
       "cache": "miss",
       "notes": []
     },
@@ -327,7 +327,17 @@
       "tool": "curl_cffi:chrome",
       "status": 200,
       "bytes": 14398,
-      "elapsed": 0.14,
+      "elapsed": 0.11,
+      "cache": "miss",
+      "notes": []
+    },
+    {
+      "url": "https://tools.launchllama.co/products/opencheap",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 51621,
+      "elapsed": 0.9,
       "cache": "miss",
       "notes": []
     },
@@ -347,17 +357,7 @@
       "tool": "curl_cffi:chrome",
       "status": 200,
       "bytes": 19177,
-      "elapsed": 0.14,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://www.aiapipk.com/directory",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 220084,
-      "elapsed": 1.63,
+      "elapsed": 0.11,
       "cache": "miss",
       "notes": []
     },
@@ -367,7 +367,7 @@
       "tool": "curl_cffi:chrome",
       "status": 200,
       "bytes": 5581,
-      "elapsed": 0.14,
+      "elapsed": 0.12,
       "cache": "miss",
       "notes": []
     },
@@ -377,7 +377,7 @@
       "tool": "curl_cffi:chrome",
       "status": 200,
       "bytes": 11798,
-      "elapsed": 0.22,
+      "elapsed": 0.2,
       "cache": "miss",
       "notes": []
     },
@@ -386,8 +386,8 @@
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 161393,
-      "elapsed": 0.21,
+      "bytes": 163982,
+      "elapsed": 0.33,
       "cache": "miss",
       "notes": []
     },
@@ -397,17 +397,7 @@
       "tool": "curl_cffi:chrome",
       "status": 200,
       "bytes": 25541,
-      "elapsed": 0.23,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://antseedstats.com/network",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 4334287,
-      "elapsed": 1.52,
+      "elapsed": 0.2,
       "cache": "miss",
       "notes": []
     },
@@ -416,8 +406,18 @@
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 234430,
-      "elapsed": 0.72,
+      "bytes": 234300,
+      "elapsed": 0.22,
+      "cache": "miss",
+      "notes": []
+    },
+    {
+      "url": "https://antseedstats.com/network",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 4734000,
+      "elapsed": 1.6,
       "cache": "miss",
       "notes": []
     },
@@ -426,8 +426,18 @@
       "ok": true,
       "tool": "curl_cffi:chrome",
       "status": 200,
-      "bytes": 183707,
-      "elapsed": 1.38,
+      "bytes": 183654,
+      "elapsed": 1.07,
+      "cache": "miss",
+      "notes": []
+    },
+    {
+      "url": "https://apiranking.com/?bench=claude&category=all&model=grok&sort=score",
+      "ok": true,
+      "tool": "curl_cffi:chrome",
+      "status": 200,
+      "bytes": 340635,
+      "elapsed": 1.01,
       "cache": "miss",
       "notes": []
     },
@@ -437,17 +447,7 @@
       "tool": "curl_cffi:chrome",
       "status": 200,
       "bytes": 16011,
-      "elapsed": 0.66,
-      "cache": "miss",
-      "notes": []
-    },
-    {
-      "url": "https://apiranking.com/?bench=claude&category=all&model=grok&sort=score",
-      "ok": true,
-      "tool": "curl_cffi:chrome",
-      "status": 200,
-      "bytes": 340725,
-      "elapsed": 1.01,
+      "elapsed": 0.77,
       "cache": "miss",
       "notes": []
     },
@@ -456,8 +456,8 @@
       "ok": true,
       "tool": "obscura",
       "status": 200,
-      "bytes": 8186,
-      "elapsed": 5.14,
+      "bytes": 8187,
+      "elapsed": 5.13,
       "cache": "miss",
       "notes": [
         "relay: relay not configured"

@@ -1,8 +1,8 @@
 # Free LLM API leaderboard
 
-Auto-generated 2026-12-12T21:17:29Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
+Auto-generated 2026-12-13T20:38:24Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
 
-**62** ranked providers · **29** more with quota but no verified model tier · **157** unverified entries · baseline = MiniMax M3.1 Flash (p50).
+**62** ranked providers · **30** more with quota but no verified model tier · **157** unverified entries · baseline = MiniMax M3.1 Flash (p50).
 
 | # | Provider | Best free model | Tier | Daily check-in | Rate limit | Signup | Endpoint | Score |
 |---|----------|-----------------|------|----------------|------------|--------|----------|-------|
@@ -32,7 +32,7 @@ Auto-generated 2026-12-12T21:17:29Z by the GitHub Actions pipeline in this repo.
 | 24 | **ChatAnywhere** | GPT 5 | 73 | — | — | github | [api.chatanywhere.tech](https://api.chatanywhere.tech/v1) | 28.9 |
 | 25 | **HyxAPI** | GPT 5 | 73 | 15 CNY | — | github | [hyxware.com](https://hyxware.com/auth?mode=register) | 28.9 |
 
-## Generous quotas, model tier not verifiable (29)
+## Generous quotas, model tier not verifiable (30)
 
 These publish a daily quota but never name a benchmark-listed model, so they cannot be scored on quality. Sorted by normalized check-in value; verify the model list before trusting one.
 
@@ -41,6 +41,7 @@ These publish a daily quota but never name a benchmark-listed model, so they can
 | Future Hub | $20.00 | 60 | — | github | [api.futureppo.top](https://api.futureppo.top/v1) |
 | Ultra Router | $28.00 | 2 | — | email | [ultrarouter.org](https://ultrarouter.org/v1) |
 | 橘子API | $50.00 | 80 | — | email | [api.juziai.cc](https://api.juziai.cc/v1) |
+| 贾维斯公益站 | $42.24 | — | — | email | [jarvisai.to](https://jarvisai.to/register) |
 | Penguin Go | $14.08 | — | — | unknown | [go.penguin.ooo](https://go.penguin.ooo/) |
 | Rinko NAI 生图公益站 | $3.52 | — | — | unknown | [nai.rinko.ai](https://nai.rinko.ai/sign-up) |
 | DGB 公益站 | $1.00 | 3 | — | email | [freeapi.dgbmc.top](https://freeapi.dgbmc.top/v1) |
@@ -52,7 +53,6 @@ These publish a daily quota but never name a benchmark-listed model, so they can
 | COCO API | 0.5 CNY | — | — | unknown | [api.cocoapi.top](https://api.cocoapi.top/sign-up) |
 | GameArtAI 公益站 | 50 pts | — | — | invite | [gameartai.top](https://gameartai.top/) |
 | GemAI（哈基米公益站） | 2026 CNY | — | — | invite | [api.gemai.cc](https://api.gemai.cc/sign-up) |
-| Ksir的小饭锅 | 5 CNY | — | — | invite | [api.biliksir.ggff.net](https://api.biliksir.ggff.net/sign-up) |
 
 ## Below baseline (2)
 
