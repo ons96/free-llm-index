@@ -1,6 +1,6 @@
 # Free LLM API leaderboard
 
-Auto-generated 2026-12-14T23:55:28Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
+Auto-generated 2026-12-16T01:44:58Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
 
 **61** ranked providers · **31** more with quota but no verified model tier · **156** unverified entries · baseline = MiniMax M3.1 Flash (p50).
 
@@ -38,9 +38,9 @@ These publish a daily quota but never name a benchmark-listed model, so they can
 
 | Provider | Daily check-in | Models advertised | Rate limit | Signup | Endpoint |
 |---|---|---|---|---|---|
-| Future Hub | $20.00 | 60 | — | github | [api.futureppo.top](https://api.futureppo.top/v1) |
-| 12ZX API公益站 | $84.48 | — | — | email | [api.12zx.net](https://api.12zx.net/register) |
-| Ultra Router | $28.00 | 1 | — | email | [ultrarouter.org](https://ultrarouter.org/v1) |
+| Future Hub | $20.00 | 61 | — | github | [api.futureppo.top](https://api.futureppo.top/v1) |
+| 12ZX API公益站 | $84.48 | — | — | oauth | [www.12zx.net](https://www.12zx.net/auth?mode=register&via=main) |
+| Ultra Router | $28.00 | 2 | — | email | [ultrarouter.org](https://ultrarouter.org/v1) |
 | 橘子API | $50.00 | 80 | — | email | [api.juziai.cc](https://api.juziai.cc/v1) |
 | 贾维斯公益站 | $42.24 | — | — | email | [jarvisai.to](https://jarvisai.to/register) |
 | Penguin Go | $14.08 | — | — | unknown | [go.penguin.ooo](https://go.penguin.ooo/) |
