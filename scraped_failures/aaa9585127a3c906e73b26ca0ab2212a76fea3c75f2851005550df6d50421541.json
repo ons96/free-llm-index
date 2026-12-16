@@ -1,0 +1,10 @@
+{
+  "url": "https://grandet.ai",
+  "attempts": 1,
+  "last_attempt": "2026-12-16T23:39:34Z",
+  "first_attempt": "2026-12-16T23:39:34Z",
+  "tool": "chain",
+  "status": 503,
+  "error": "all tiers failed: relay: relay not configured; reader: HTTP 401; stealthy: ModuleNotFoundError: No module named 'scrapling'",
+  "exhausted": false
+}
