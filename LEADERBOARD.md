@@ -1,8 +1,8 @@
 # Free LLM API leaderboard
 
-Auto-generated 2026-12-18T11:46:46Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
+Auto-generated 2026-12-18T21:27:05Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
 
-**61** ranked providers · **32** more with quota but no verified model tier · **156** unverified entries · baseline = MiniMax M3.1 Flash (p50).
+**60** ranked providers · **31** more with quota but no verified model tier · **157** unverified entries · baseline = MiniMax M3.1 Flash (p50).
 
 | # | Provider | Best free model | Tier | Daily check-in | Rate limit | Signup | Endpoint | Score |
 |---|----------|-----------------|------|----------------|------------|--------|----------|-------|
@@ -32,7 +32,7 @@ Auto-generated 2026-12-18T11:46:46Z by the GitHub Actions pipeline in this repo.
 | 24 | **HyxAPI** | GPT 5 | 73 | 15 CNY | — | github | [hyxware.com](https://hyxware.com/auth?mode=register) | 28.9 |
 | 25 | **Any Router** | GPT-5.6 Sol | 91 | 25 usd | — | invite | [anyrouter.top](https://anyrouter.top/register) | 28.8 |
 
-## Generous quotas, model tier not verifiable (32)
+## Generous quotas, model tier not verifiable (31)
 
 These publish a daily quota but never name a benchmark-listed model, so they cannot be scored on quality. Sorted by normalized check-in value; verify the model list before trusting one.
 
@@ -40,19 +40,19 @@ These publish a daily quota but never name a benchmark-listed model, so they can
 |---|---|---|---|---|---|
 | Future Hub | $20.00 | 57 | — | github | [api.futureppo.top](https://api.futureppo.top/v1) |
 | 12ZX API公益站 | $84.48 | — | — | oauth | [www.12zx.net](https://www.12zx.net/auth?mode=register&via=main) |
-| Ultra Router | $28.00 | 1 | — | email | [ultrarouter.org](https://ultrarouter.org/v1) |
+| Ultra Router | $28.00 | 2 | — | email | [ultrarouter.org](https://ultrarouter.org/v1) |
 | 橘子API | $50.00 | 80 | — | email | [api.juziai.cc](https://api.juziai.cc/v1) |
 | 贾维斯公益站 | $42.24 | — | — | email | [jarvisai.to](https://jarvisai.to/register) |
-| Penguin Go | $14.08 | — | — | unknown | [go.penguin.ooo](https://go.penguin.ooo/) |
 | Rinko NAI 生图公益站 | $3.52 | — | — | unknown | [nai.rinko.ai](https://nai.rinko.ai/sign-up) |
 | DGB 公益站 | $1.00 | 3 | — | email | [freeapi.dgbmc.top](https://freeapi.dgbmc.top/v1) |
 | 大肥鱼公益站 | $0.70 | — | — | email | [arc.103-121-95-72.sslip.io](https://arc.103-121-95-72.sslip.io/register) |
-| Tokeness | $0.50 | 53 | — | github | [n.tokeness.dev](https://n.tokeness.dev/v1) |
+| Tokeness | $0.50 | 52 | — | github | [n.tokeness.dev](https://n.tokeness.dev/v1) |
 | Zenshi | $0.42 | — | — | email | [zenshi.pages.dev](https://zenshi.pages.dev/login?next=/forum) |
 | 聚合 API（aiyiwei） | $0.30 | — | — | email | [aiyiwei.vip](https://aiyiwei.vip/v1) |
 | 万家灯火 | $0.01 | — | — | email | [wjapi.vip](https://wjapi.vip) |
 | COCO API | 0.5 CNY | — | — | unknown | [api.cocoapi.top](https://api.cocoapi.top/sign-up) |
 | GameArtAI 公益站 | 50 pts | — | — | invite | [gameartai.top](https://gameartai.top/) |
+| GemAI（哈基米公益站） | 2026 CNY | — | — | invite | [api.gemai.cc](https://api.gemai.cc/sign-up) |
 
 ## Below baseline (2)
 
