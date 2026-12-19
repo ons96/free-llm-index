@@ -1,8 +1,8 @@
 # Free LLM API leaderboard
 
-Auto-generated 2026-12-19T11:14:12Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
+Auto-generated 2026-12-19T20:43:41Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
 
-**60** ranked providers · **31** more with quota but no verified model tier · **157** unverified entries · baseline = MiniMax M3.1 Flash (p50).
+**61** ranked providers · **31** more with quota but no verified model tier · **157** unverified entries · baseline = MiniMax M3.1 Flash (p50).
 
 | # | Provider | Best free model | Tier | Daily check-in | Rate limit | Signup | Endpoint | Score |
 |---|----------|-----------------|------|----------------|------------|--------|----------|-------|
@@ -38,15 +38,15 @@ These publish a daily quota but never name a benchmark-listed model, so they can
 
 | Provider | Daily check-in | Models advertised | Rate limit | Signup | Endpoint |
 |---|---|---|---|---|---|
-| Future Hub | $20.00 | 57 | — | github | [api.futureppo.top](https://api.futureppo.top/v1) |
+| Future Hub | $20.00 | 56 | — | github | [api.futureppo.top](https://api.futureppo.top/v1) |
 | 12ZX API公益站 | $84.48 | — | — | oauth | [www.12zx.net](https://www.12zx.net/auth?mode=register&via=main) |
-| Ultra Router | $28.00 | 2 | — | email | [ultrarouter.org](https://ultrarouter.org/v1) |
+| Ultra Router | $28.00 | 1 | — | email | [ultrarouter.org](https://ultrarouter.org/v1) |
 | 橘子API | $50.00 | 80 | — | email | [api.juziai.cc](https://api.juziai.cc/v1) |
 | 贾维斯公益站 | $42.24 | — | — | email | [jarvisai.to](https://jarvisai.to/register) |
 | Rinko NAI 生图公益站 | $3.52 | — | — | unknown | [nai.rinko.ai](https://nai.rinko.ai/sign-up) |
 | DGB 公益站 | $1.00 | 3 | — | email | [freeapi.dgbmc.top](https://freeapi.dgbmc.top/v1) |
 | 大肥鱼公益站 | $0.70 | — | — | email | [arc.103-121-95-72.sslip.io](https://arc.103-121-95-72.sslip.io/register) |
-| Tokeness | $0.50 | 52 | — | github | [n.tokeness.dev](https://n.tokeness.dev/v1) |
+| Tokeness | $0.50 | 54 | — | github | [n.tokeness.dev](https://n.tokeness.dev/v1) |
 | Zenshi | $0.42 | — | — | email | [zenshi.pages.dev](https://zenshi.pages.dev/login?next=/forum) |
 | 聚合 API（aiyiwei） | $0.30 | — | — | email | [aiyiwei.vip](https://aiyiwei.vip/v1) |
 | 万家灯火 | $0.01 | — | — | email | [wjapi.vip](https://wjapi.vip) |
