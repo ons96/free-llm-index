@@ -1,8 +1,8 @@
 # Free LLM API leaderboard
 
-Auto-generated 2026-12-20T11:24:03Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
+Auto-generated 2026-12-20T20:55:44Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
 
-**61** ranked providers · **31** more with quota but no verified model tier · **157** unverified entries · baseline = MiniMax M3.1 Flash (p50).
+**54** ranked providers · **31** more with quota but no verified model tier · **141** unverified entries · baseline = MiniMax M3.1 Flash (p50).
 
 | # | Provider | Best free model | Tier | Daily check-in | Rate limit | Signup | Endpoint | Score |
 |---|----------|-----------------|------|----------------|------------|--------|----------|-------|
@@ -12,25 +12,25 @@ Auto-generated 2026-12-20T11:24:03Z by the GitHub Actions pipeline in this repo.
 | 4 | **Axis AI 公益站** | GPT-6 Astra | 99 | $0.70 | — | github | [ai.onyxaxis.org](https://ai.onyxaxis.org/register) | 48.7 |
 | 5 | **TokenForge（tokengate）** | Claude Opus 5 | 93 | $2.82 | — | invite | [tokenforge.ai.studio](https://tokenforge.ai.studio/sign-up) | 47.5 |
 | 6 | **Impact Relay** | DeepSeek V4.1 Flash | 84 | — | 120 RPM | email | [api.impact-relay.com](https://api.impact-relay.com/v1) | 41.6 |
-| 7 | **SunAPI** | GPT-6 Astra | 99 | — | 50 RPM | unknown | — | 40.8 |
-| 8 | **维云** | Claude Opus 5 | 93 | — ⚠️ | — | github | [vsllm.com](https://vsllm.com/v1) | 36.8 |
-| 9 | **Long的AI** | Gemini 3.8 Flash | 88 | — | — | github | [aaawinn.xyz](https://aaawinn.xyz/v1) | 34.8 |
-| 10 | **KEY RUO 公益站** | Claude Opus 5.5 | 95 | 100 pts | — | email | [keyruo.com](https://keyruo.com) | 33.9 |
-| 11 | **sunapi 公益站** | GPT-5.6 Sol | 91 | — | — | email | [sunapi.5201201314.top](https://sunapi.5201201314.top/sign-up) | 32.4 |
-| 12 | **Groq** | DeepSeek R1 | 78 | — | 30 RPM · 14400 RPD | unknown | [console.groq.com](https://console.groq.com/keys) | 32.2 |
-| 13 | **bmapi 公益站** | GPT-5.5 | 89 | 100 pts | — | email | [bmapi.020212.xyz](https://bmapi.020212.xyz/v1) | 31.7 |
-| 14 | **回声API** | Gemini 3.8 Flash | 88 | 1 CNY | — | email | [echoapi.net](https://echoapi.net/sign-up) | 31.4 |
-| 15 | **Key智API** | DeepSeek V4.1 Flash | 84 | — | — | email | [aitokey.top](https://aitokey.top) | 29.9 |
-| 16 | **OpenCSG** | DeepSeek V4.1 Flash | 84 | — | — | email | [opencsg.com](https://opencsg.com/aigateway/v1) | 29.9 |
-| 17 | **墨白公益站** | DeepSeek V4.1 Flash | 84 | 1 CNY | — | email | [new.ai.hinswu.top](https://new.ai.hinswu.top/sign-up) | 29.9 |
-| 18 | **700+ models. Best Prices.** | GPT-6 Astra | 99 | — | — | unknown | [antseedstats.com](https://antseedstats.com/network) | 29.4 |
-| 19 | **ChatflowsAI 公益站** | GPT-6 Astra | 99 | 50 pts | — | unknown | [ai.chatflowsai.com](https://ai.chatflowsai.com/register) | 29.4 |
-| 20 | **FreeGG** | GPT-6.1 Sol | 99 | 20 CNY | — | unknown | [freegg.app](https://freegg.app/sign-up) | 29.4 |
-| 21 | **OmniRush** | GPT-6 Astra | 99 | — | — | unknown | [omnirush.ai](https://omnirush.ai/console) | 29.4 |
-| 22 | **StarBridge 公益站** | GPT-6 Astra | 99 | 10 CNY | — | unknown | [api.careke.cn](https://api.careke.cn/sign-up) | 29.4 |
-| 23 | **ChatAnywhere** | GPT 5 | 73 | — | — | github | [api.chatanywhere.tech](https://api.chatanywhere.tech/v1) | 28.9 |
-| 24 | **HyxAPI** | GPT 5 | 73 | 15 CNY | — | github | [hyxware.com](https://hyxware.com/auth?mode=register) | 28.9 |
-| 25 | **Any Router** | GPT-5.6 Sol | 91 | 25 usd | — | invite | [anyrouter.top](https://anyrouter.top/register) | 28.8 |
+| 7 | **维云** | Claude Opus 5 | 93 | — ⚠️ | — | github | [vsllm.com](https://vsllm.com/v1) | 36.8 |
+| 8 | **Long的AI** | Gemini 3.8 Flash | 88 | — | — | github | [aaawinn.xyz](https://aaawinn.xyz/v1) | 34.8 |
+| 9 | **KEY RUO 公益站** | Claude Opus 5.5 | 95 | 100 pts | — | email | [keyruo.com](https://keyruo.com) | 33.9 |
+| 10 | **sunapi 公益站** | GPT-5.6 Sol | 91 | — | — | email | [sunapi.5201201314.top](https://sunapi.5201201314.top/sign-up) | 32.4 |
+| 11 | **bmapi 公益站** | GPT-5.5 | 89 | 100 pts | — | email | [bmapi.020212.xyz](https://bmapi.020212.xyz/v1) | 31.7 |
+| 12 | **回声API** | Gemini 3.8 Flash | 88 | 1 CNY | — | email | [echoapi.net](https://echoapi.net/sign-up) | 31.4 |
+| 13 | **Key智API** | DeepSeek V4.1 Flash | 84 | — | — | email | [aitokey.top](https://aitokey.top) | 29.9 |
+| 14 | **OpenCSG** | DeepSeek V4.1 Flash | 84 | — | — | email | [opencsg.com](https://opencsg.com/aigateway/v1) | 29.9 |
+| 15 | **墨白公益站** | DeepSeek V4.1 Flash | 84 | 1 CNY | — | email | [new.ai.hinswu.top](https://new.ai.hinswu.top/sign-up) | 29.9 |
+| 16 | **700+ models. Best Prices.** | GPT-6 Astra | 99 | — | — | unknown | [antseedstats.com](https://antseedstats.com/network) | 29.4 |
+| 17 | **ChatflowsAI 公益站** | GPT-6 Astra | 99 | 50 pts | — | unknown | [ai.chatflowsai.com](https://ai.chatflowsai.com/register) | 29.4 |
+| 18 | **FreeGG** | GPT-6.1 Sol | 99 | 20 CNY | — | unknown | [freegg.app](https://freegg.app/sign-up) | 29.4 |
+| 19 | **OmniRush** | GPT-6 Astra | 99 | — | — | unknown | [omnirush.ai](https://omnirush.ai/console) | 29.4 |
+| 20 | **StarBridge 公益站** | GPT-6 Astra | 99 | 10 CNY | — | unknown | [api.careke.cn](https://api.careke.cn/sign-up) | 29.4 |
+| 21 | **SunAPI** | GPT-6 Astra | 99 | — | — | unknown | — | 29.4 |
+| 22 | **ChatAnywhere** | GPT 5 | 73 | — | — | github | [api.chatanywhere.tech](https://api.chatanywhere.tech/v1) | 28.9 |
+| 23 | **HyxAPI** | GPT 5 | 73 | 15 CNY | — | github | [hyxware.com](https://hyxware.com/auth?mode=register) | 28.9 |
+| 24 | **Any Router** | GPT-5.6 Sol | 91 | 25 usd | — | invite | [anyrouter.top](https://anyrouter.top/register) | 28.8 |
+| 25 | **NOFX** | GPT-5.6 Sol | 91 | 5 pts | — | invite | [nofx.one](https://nofx.one/zh-CN/sign-in) | 28.8 |
 
 ## Generous quotas, model tier not verifiable (31)
 
@@ -38,18 +38,18 @@ These publish a daily quota but never name a benchmark-listed model, so they can
 
 | Provider | Daily check-in | Models advertised | Rate limit | Signup | Endpoint |
 |---|---|---|---|---|---|
-| Future Hub | $20.00 | 56 | — | github | [api.futureppo.top](https://api.futureppo.top/v1) |
-| 12ZX API公益站 | $84.48 | — | — | oauth | [www.12zx.net](https://www.12zx.net/auth?mode=register&via=main) |
+| Future Hub | $20.00 | 55 | — | github | [api.futureppo.top](https://api.futureppo.top/v1) |
 | Ultra Router | $28.00 | 1 | — | email | [ultrarouter.org](https://ultrarouter.org/v1) |
 | 橘子API | $50.00 | 80 | — | email | [api.juziai.cc](https://api.juziai.cc/v1) |
 | 贾维斯公益站 | $42.24 | — | — | email | [jarvisai.to](https://jarvisai.to/register) |
 | Rinko NAI 生图公益站 | $3.52 | — | — | unknown | [nai.rinko.ai](https://nai.rinko.ai/sign-up) |
 | DGB 公益站 | $1.00 | 3 | — | email | [freeapi.dgbmc.top](https://freeapi.dgbmc.top/v1) |
 | 大肥鱼公益站 | $0.70 | — | — | email | [arc.103-121-95-72.sslip.io](https://arc.103-121-95-72.sslip.io/register) |
-| Tokeness | $0.50 | 54 | — | github | [n.tokeness.dev](https://n.tokeness.dev/v1) |
+| Tokeness | $0.50 | 56 | — | github | [n.tokeness.dev](https://n.tokeness.dev/v1) |
 | Zenshi | $0.42 | — | — | email | [zenshi.pages.dev](https://zenshi.pages.dev/login?next=/forum) |
 | 聚合 API（aiyiwei） | $0.30 | — | — | email | [aiyiwei.vip](https://aiyiwei.vip/v1) |
 | 万家灯火 | $0.01 | — | — | email | [wjapi.vip](https://wjapi.vip) |
+| 12ZX API 公益站 | $84.48 | — | — | oauth | [api.12zx.net](https://api.12zx.net/register) |
 | COCO API | 0.5 CNY | — | — | unknown | [api.cocoapi.top](https://api.cocoapi.top/sign-up) |
 | GameArtAI 公益站 | 50 pts | — | — | invite | [gameartai.top](https://gameartai.top/) |
 | GemAI（哈基米公益站） | 2026 CNY | — | — | invite | [api.gemai.cc](https://api.gemai.cc/sign-up) |
