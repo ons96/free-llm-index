@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:12:45Z",
+  "generated_at": "2026-12-22T22:38:28Z",
   "source": "https://modelbenchmark.io/leaderboard",
   "models": [
     {
@@ -7,56 +7,56 @@
       "model": "GPT-6 Astra",
       "lab": "OpenAI",
       "percentile": 99,
-      "out_price_usd_per_m": 41.2
+      "out_price_usd_per_m": 50.0
     },
     {
       "rank": 2,
       "model": "GPT-6.1 Sol",
       "lab": "OpenAI",
       "percentile": 99,
-      "out_price_usd_per_m": 8.24
+      "out_price_usd_per_m": 10.0
     },
     {
       "rank": 3,
       "model": "Claude Fable 5",
       "lab": "Anthropic",
       "percentile": 98,
-      "out_price_usd_per_m": 25.75
+      "out_price_usd_per_m": 50.0
     },
     {
       "rank": 4,
       "model": "Claude Opus 5.5",
       "lab": "Anthropic",
       "percentile": 95,
-      "out_price_usd_per_m": 13.39
+      "out_price_usd_per_m": 20.0
     },
     {
       "rank": 5,
       "model": "Claude Opus 5",
       "lab": "Anthropic",
       "percentile": 93,
-      "out_price_usd_per_m": 16.7375
+      "out_price_usd_per_m": 25.0
     },
     {
       "rank": 6,
       "model": "Claude Fable 5.1",
       "lab": "Anthropic",
       "percentile": 92,
-      "out_price_usd_per_m": 45.32
+      "out_price_usd_per_m": 50.0
     },
     {
       "rank": 7,
       "model": "GPT-6 Sol",
       "lab": "OpenAI",
       "percentile": 92,
-      "out_price_usd_per_m": 8.24
+      "out_price_usd_per_m": 10.0
     },
     {
       "rank": 8,
       "model": "GPT-5.6 Sol",
       "lab": "OpenAI",
       "percentile": 91,
-      "out_price_usd_per_m": 24.72
+      "out_price_usd_per_m": 30.0
     },
     {
       "rank": 9,
@@ -70,14 +70,14 @@
       "model": "GPT-5.5",
       "lab": "OpenAI",
       "percentile": 89,
-      "out_price_usd_per_m": 24.72
+      "out_price_usd_per_m": 30.0
     },
     {
       "rank": 11,
       "model": "Claude Sonnet 5.5",
       "lab": "Anthropic",
       "percentile": 89,
-      "out_price_usd_per_m": 9.064
+      "out_price_usd_per_m": 10.0
     },
     {
       "rank": 12,
@@ -91,42 +91,42 @@
       "model": "Qwen3.8 Max",
       "lab": "Alibaba",
       "percentile": 88,
-      "out_price_usd_per_m": 10.2857
+      "out_price_usd_per_m": 5.4
     },
     {
       "rank": 14,
       "model": "Gemini 3.8 Flash",
       "lab": "Google",
       "percentile": 88,
-      "out_price_usd_per_m": 3.09
+      "out_price_usd_per_m": 3.75
     },
     {
       "rank": 15,
       "model": "DeepSeek V4 Pro 0813",
       "lab": "DeepSeek",
       "percentile": 86,
-      "out_price_usd_per_m": 7.7143
+      "out_price_usd_per_m": 0.0
     },
     {
       "rank": 16,
       "model": "Claude Opus 4.8",
       "lab": "Anthropic",
       "percentile": 86,
-      "out_price_usd_per_m": 16.7375
+      "out_price_usd_per_m": 25.0
     },
     {
       "rank": 17,
       "model": "GPT-5.6 Terra",
       "lab": "OpenAI",
       "percentile": 85,
-      "out_price_usd_per_m": 9.888
+      "out_price_usd_per_m": 15.0
     },
     {
       "rank": 18,
       "model": "GPT-5.4",
       "lab": "OpenAI",
       "percentile": 85,
-      "out_price_usd_per_m": 12.36
+      "out_price_usd_per_m": 15.0
     },
     {
       "rank": 19,
@@ -140,7 +140,7 @@
       "model": "DeepSeek V4.1 Flash",
       "lab": "DeepSeek",
       "percentile": 84,
-      "out_price_usd_per_m": 0.8837
+      "out_price_usd_per_m": 1.08
     },
     {
       "rank": 21,
@@ -168,7 +168,7 @@
       "model": "GLM-5.3",
       "lab": "Zhipu",
       "percentile": 80,
-      "out_price_usd_per_m": 4.0788
+      "out_price_usd_per_m": 3.96
     },
     {
       "rank": 25,
@@ -189,7 +189,7 @@
       "model": "Claude Opus 4.7",
       "lab": "Anthropic",
       "percentile": 79,
-      "out_price_usd_per_m": 16.7375
+      "out_price_usd_per_m": 25.0
     },
     {
       "rank": 28,
@@ -203,35 +203,35 @@
       "model": "DeepSeek R1",
       "lab": "DeepSeek",
       "percentile": 78,
-      "out_price_usd_per_m": 2.3912
+      "out_price_usd_per_m": 5.4
     },
     {
       "rank": 30,
       "model": "Kimi K3",
       "lab": "Kimi",
       "percentile": 78,
-      "out_price_usd_per_m": 1.2
+      "out_price_usd_per_m": 3.0
     },
     {
       "rank": 31,
       "model": "Gemini 3.1 Pro Preview",
       "lab": "Google",
       "percentile": 77,
-      "out_price_usd_per_m": 9.888
+      "out_price_usd_per_m": 12.0
     },
     {
       "rank": 32,
       "model": "Claude Sonnet 5",
       "lab": "Anthropic",
       "percentile": 76,
-      "out_price_usd_per_m": 6.695
+      "out_price_usd_per_m": 10.0
     },
     {
       "rank": 33,
       "model": "Claude Haiku 5.5",
       "lab": "Anthropic",
       "percentile": 75,
-      "out_price_usd_per_m": 0.4532
+      "out_price_usd_per_m": 0.5
     },
     {
       "rank": 34,
@@ -245,7 +245,7 @@
       "model": "Qwen3.7-Max",
       "lab": "Alibaba",
       "percentile": 74,
-      "out_price_usd_per_m": 4.425
+      "out_price_usd_per_m": 7.5
     },
     {
       "rank": 36,
@@ -259,7 +259,7 @@
       "model": "DeepSeek-V3.2-Exp",
       "lab": "DeepSeek",
       "percentile": 71,
-      "out_price_usd_per_m": 0.38
+      "out_price_usd_per_m": 0.95
     },
     {
       "rank": 38,
@@ -273,7 +273,7 @@
       "model": "Kimi K2 Instruct",
       "lab": "Kimi",
       "percentile": 71,
-      "out_price_usd_per_m": 2.5
+      "out_price_usd_per_m": 2.3188
     },
     {
       "rank": 40,
@@ -287,14 +287,14 @@
       "model": "o3",
       "lab": "OpenAI",
       "percentile": 70,
-      "out_price_usd_per_m": 7.9928
+      "out_price_usd_per_m": 8.0
     },
     {
       "rank": 42,
       "model": "DeepSeek V4 Flash 0731",
       "lab": "DeepSeek",
       "percentile": 70,
-      "out_price_usd_per_m": 1.2236
+      "out_price_usd_per_m": 0.0
     },
     {
       "rank": 43,
@@ -308,14 +308,14 @@
       "model": "GLM 5",
       "lab": "Zhipu",
       "percentile": 68,
-      "out_price_usd_per_m": 1.92
+      "out_price_usd_per_m": 3.2
     },
     {
       "rank": 45,
       "model": "Gemini 3.6 Flash",
       "lab": "Google",
       "percentile": 68,
-      "out_price_usd_per_m": 3.09
+      "out_price_usd_per_m": 3.75
     },
     {
       "rank": 46,
@@ -336,7 +336,7 @@
       "model": "GPT-5.6 Luna",
       "lab": "OpenAI",
       "percentile": 67,
-      "out_price_usd_per_m": 0.618
+      "out_price_usd_per_m": 6.0
     },
     {
       "rank": 49,
@@ -350,7 +350,7 @@
       "model": "Claude Opus 4.6",
       "lab": "Anthropic",
       "percentile": 65,
-      "out_price_usd_per_m": 27.5
+      "out_price_usd_per_m": 25.0
     },
     {
       "rank": 51,
@@ -371,14 +371,14 @@
       "model": "Qwen3.6 Plus",
       "lab": "Alibaba",
       "percentile": 62,
-      "out_price_usd_per_m": 1.95
+      "out_price_usd_per_m": 3.0
     },
     {
       "rank": 54,
       "model": "Kimi K2.6",
       "lab": "Kimi",
       "percentile": 61,
-      "out_price_usd_per_m": 4.0351
+      "out_price_usd_per_m": 4.0
     },
     {
       "rank": 55,
@@ -392,21 +392,21 @@
       "model": "GPT-6 Luna",
       "lab": "OpenAI",
       "percentile": 60,
-      "out_price_usd_per_m": 0.2575
+      "out_price_usd_per_m": 0.5
     },
     {
       "rank": 57,
       "model": "GLM-5.2",
       "lab": "Zhipu",
       "percentile": 59,
-      "out_price_usd_per_m": 3.9882
+      "out_price_usd_per_m": 4.4
     },
     {
       "rank": 58,
       "model": "Qwen3.6 27B",
       "lab": "Alibaba",
       "percentile": 59,
-      "out_price_usd_per_m": 2.6988
+      "out_price_usd_per_m": 3.6
     },
     {
       "rank": 59,
@@ -420,7 +420,7 @@
       "model": "GLM-5.3-Flash",
       "lab": "Zhipu",
       "percentile": 56,
-      "out_price_usd_per_m": 0.5
+      "out_price_usd_per_m": 0.45
     },
     {
       "rank": 61,
@@ -434,21 +434,21 @@
       "model": "Mistral Large 4",
       "lab": "Mistral",
       "percentile": 53,
-      "out_price_usd_per_m": 4.4156
+      "out_price_usd_per_m": 2.1
     },
     {
       "rank": 63,
       "model": "T Inkling",
       "lab": "Thinking Machines",
       "percentile": 53,
-      "out_price_usd_per_m": 5.0
+      "out_price_usd_per_m": 4.05
     },
     {
       "rank": 64,
       "model": "o1-2024-12-17",
       "lab": "OpenAI",
       "percentile": 52,
-      "out_price_usd_per_m": 54.0
+      "out_price_usd_per_m": 60.0
     },
     {
       "rank": 65,
@@ -462,7 +462,7 @@
       "model": "o4-mini",
       "lab": "OpenAI",
       "percentile": 50,
-      "out_price_usd_per_m": 4.0
+      "out_price_usd_per_m": 4.4
     },
     {
       "rank": 67,
@@ -483,28 +483,28 @@
       "model": "MiniMax M3",
       "lab": "MiniMax",
       "percentile": 47,
-      "out_price_usd_per_m": 0.0
+      "out_price_usd_per_m": 1.08
     },
     {
       "rank": 70,
       "model": "GPT-5.4 mini",
       "lab": "OpenAI",
       "percentile": 47,
-      "out_price_usd_per_m": 2.3175
+      "out_price_usd_per_m": 4.5
     },
     {
       "rank": 71,
       "model": "Claude Opus 4.5",
       "lab": "Anthropic",
       "percentile": 46,
-      "out_price_usd_per_m": 27.5
+      "out_price_usd_per_m": 25.0
     },
     {
       "rank": 72,
       "model": "GPT-5.4 nano",
       "lab": "OpenAI",
       "percentile": 46,
-      "out_price_usd_per_m": 0.6438
+      "out_price_usd_per_m": 1.25
     },
     {
       "rank": 73,
@@ -518,28 +518,28 @@
       "model": "gpt-oss-120b",
       "lab": "OpenAI",
       "percentile": 43,
-      "out_price_usd_per_m": 0.6
+      "out_price_usd_per_m": 0.0
     },
     {
       "rank": 75,
       "model": "QwQ 32B",
       "lab": "Alibaba",
       "percentile": 43,
-      "out_price_usd_per_m": 1.0
+      "out_price_usd_per_m": 5.064
     },
     {
       "rank": 76,
       "model": "O3 Mini",
       "lab": "OpenAI",
       "percentile": 39,
-      "out_price_usd_per_m": 4.0
+      "out_price_usd_per_m": 4.4
     },
     {
       "rank": 77,
       "model": "GLM 4.6",
       "lab": "Zhipu",
       "percentile": 37,
-      "out_price_usd_per_m": 2.0
+      "out_price_usd_per_m": 2.2
     },
     {
       "rank": 78,
@@ -574,7 +574,7 @@
       "model": "Gemini 3.5 Flash-Lite",
       "lab": "Google",
       "percentile": 32,
-      "out_price_usd_per_m": 2.06
+      "out_price_usd_per_m": 2.5
     },
     {
       "rank": 83,
@@ -588,7 +588,7 @@
       "model": "Llama 4 Maverick Instruct",
       "lab": "Meta",
       "percentile": 28,
-      "out_price_usd_per_m": 1.0
+      "out_price_usd_per_m": 0.97
     },
     {
       "rank": 85,
@@ -609,7 +609,7 @@
       "model": "Llama 4 Scout Instruct",
       "lab": "Meta",
       "percentile": 19,
-      "out_price_usd_per_m": 0.3
+      "out_price_usd_per_m": 0.66
     },
     {
       "rank": 88,
