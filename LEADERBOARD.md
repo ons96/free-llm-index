@@ -1,8 +1,8 @@
 # Free LLM API leaderboard
 
-Auto-generated 2026-12-23T12:53:09Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
+Auto-generated 2026-12-23T22:26:06Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
 
-**54** ranked providers · **31** more with quota but no verified model tier · **141** unverified entries · baseline = MiniMax M3.1 Flash (p50).
+**54** ranked providers · **30** more with quota but no verified model tier · **141** unverified entries · baseline = MiniMax M3.1 Flash (p50).
 
 | # | Provider | Best free model | Tier | Daily check-in | Rate limit | Signup | Endpoint | Score |
 |---|----------|-----------------|------|----------------|------------|--------|----------|-------|
@@ -21,7 +21,7 @@ Auto-generated 2026-12-23T12:53:09Z by the GitHub Actions pipeline in this repo.
 | 13 | **Key智API** | DeepSeek V4.1 Flash | 84 | — | — | email | [aitokey.top](https://aitokey.top) | 29.9 |
 | 14 | **OpenCSG** | DeepSeek V4.1 Flash | 84 | — | — | email | [opencsg.com](https://opencsg.com/aigateway/v1) | 29.9 |
 | 15 | **墨白公益站** | DeepSeek V4.1 Flash | 84 | 1 CNY | — | email | [new.ai.hinswu.top](https://new.ai.hinswu.top/sign-up) | 29.9 |
-| 16 | **1,300+ models. Best Prices.** | GPT-6.1 Sol | 99 | — | — | unknown | [antseedstats.com](https://antseedstats.com/network) | 29.4 |
+| 16 | **1,300+ models. Best Prices.** | GPT-6 Astra | 99 | — | — | unknown | [antseedstats.com](https://antseedstats.com/network) | 29.4 |
 | 17 | **ChatflowsAI 公益站** | GPT-6 Astra | 99 | 50 pts | — | unknown | [ai.chatflowsai.com](https://ai.chatflowsai.com/register) | 29.4 |
 | 18 | **FreeGG** | GPT-6.1 Sol | 99 | 20 CNY | — | unknown | [freegg.app](https://freegg.app/sign-up) | 29.4 |
 | 19 | **OmniRush** | GPT-6 Astra | 99 | — | — | unknown | [omnirush.ai](https://omnirush.ai/console) | 29.4 |
@@ -32,20 +32,20 @@ Auto-generated 2026-12-23T12:53:09Z by the GitHub Actions pipeline in this repo.
 | 24 | **Any Router** | GPT-5.6 Sol | 91 | 25 usd | — | invite | [anyrouter.top](https://anyrouter.top/register) | 28.8 |
 | 25 | **NOFX** | GPT-5.6 Sol | 91 | 5 pts | — | invite | [nofx.one](https://nofx.one/zh-CN/sign-in) | 28.8 |
 
-## Generous quotas, model tier not verifiable (31)
+## Generous quotas, model tier not verifiable (30)
 
 These publish a daily quota but never name a benchmark-listed model, so they cannot be scored on quality. Sorted by normalized check-in value; verify the model list before trusting one.
 
 | Provider | Daily check-in | Models advertised | Rate limit | Signup | Endpoint |
 |---|---|---|---|---|---|
 | Future Hub | $20.00 | 55 | — | github | [api.futureppo.top](https://api.futureppo.top/v1) |
-| Ultra Router | $28.00 | 2 | — | email | [ultrarouter.org](https://ultrarouter.org/v1) |
+| Ultra Router | $28.00 | 1 | — | email | [ultrarouter.org](https://ultrarouter.org/v1) |
 | 橘子API | $50.00 | 80 | — | email | [api.juziai.cc](https://api.juziai.cc/v1) |
 | 贾维斯公益站 | $42.24 | — | — | email | [jarvisai.to](https://jarvisai.to/register) |
 | Rinko NAI 生图公益站 | $3.52 | — | — | unknown | [nai.rinko.ai](https://nai.rinko.ai/sign-up) |
 | DGB 公益站 | $1.00 | 3 | — | email | [freeapi.dgbmc.top](https://freeapi.dgbmc.top/v1) |
 | 大肥鱼公益站 | $0.70 | — | — | email | [arc.103-121-95-72.sslip.io](https://arc.103-121-95-72.sslip.io/register) |
-| Tokeness | $0.50 | 56 | — | github | [n.tokeness.dev](https://n.tokeness.dev/v1) |
+| Tokeness | $0.50 | 58 | — | github | [n.tokeness.dev](https://n.tokeness.dev/v1) |
 | Zenshi | $0.42 | — | — | email | [zenshi.pages.dev](https://zenshi.pages.dev/login?next=/forum) |
 | 聚合 API（aiyiwei） | $0.30 | — | — | email | [aiyiwei.vip](https://aiyiwei.vip/v1) |
 | 万家灯火 | $0.01 | — | — | email | [wjapi.vip](https://wjapi.vip) |

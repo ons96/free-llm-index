@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T12:53:09Z",
+  "last_updated": "2026-12-23T22:26:06Z",
   "prompt_version": "2026-11-25.1",
   "coverage": {
     "sources_configured": 46,
@@ -7,7 +7,7 @@
     "sources_failed": 0,
     "providers_total": 254,
     "providers_ranked": 54,
-    "providers_quota_only": 31,
+    "providers_quota_only": 30,
     "providers_unverified": 141,
     "openrouter_free_models": 18
   },
@@ -17,57 +17,57 @@
       "url": "https://www.hvoyai.com/en/leaderboard/opus55",
       "role": "agg",
       "candidates": 0,
-      "domains": 65,
-      "bytes": 270898
+      "domains": 71,
+      "bytes": 288486
     },
     {
       "url": "https://agentrouter.org",
       "role": "seed",
       "candidates": 1,
       "domains": 2,
-      "bytes": 16125
+      "bytes": 16393
     },
     {
       "url": "https://openrouter.ai/api/v1/models",
       "role": "modelindex",
       "candidates": 0,
       "domains": 0,
-      "bytes": 983954
+      "bytes": 984177
     },
     {
       "url": "https://www.china-ai-arbitrage.xyz/free-tokens",
       "role": "seed",
       "candidates": 1,
       "domains": 18,
-      "bytes": 418527
+      "bytes": 418604
     },
     {
       "url": "https://qubax.ai/models",
       "role": "seed",
       "candidates": 1,
       "domains": 11,
-      "bytes": 372045
+      "bytes": 377565
     },
     {
       "url": "https://raw.githubusercontent.com/Chenking-maker/api-rank/master/README.md",
       "role": "agg",
       "candidates": 0,
-      "domains": 15,
-      "bytes": 20721
+      "domains": 35,
+      "bytes": 28489
     },
     {
       "url": "https://apiranking.com/?bench=claude&category=all&model=grok&sort=score",
       "role": "agg",
       "candidates": 0,
       "domains": 43,
-      "bytes": 390299
+      "bytes": 391987
     },
     {
       "url": "https://priceai.cc",
       "role": "agg",
       "candidates": 0,
       "domains": 6,
-      "bytes": 254841
+      "bytes": 254816
     },
     {
       "url": "https://raw.githubusercontent.com/HughPython/free-llm-api-cn/main/README.md",
@@ -102,7 +102,7 @@
       "role": "seed",
       "candidates": 32,
       "domains": 0,
-      "bytes": 10440
+      "bytes": 10802
     },
     {
       "url": "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/README.md",
@@ -116,21 +116,21 @@
       "role": "agg",
       "candidates": 0,
       "domains": 7,
-      "bytes": 5901701
+      "bytes": 5669376
     },
     {
       "url": "https://www.apizdm.com",
       "role": "agg",
       "candidates": 0,
       "domains": 4,
-      "bytes": 59954
+      "bytes": 59922
     },
     {
       "url": "https://opencheap.si/models",
       "role": "seed",
       "candidates": 1,
-      "domains": 7,
-      "bytes": 1024728
+      "domains": 5,
+      "bytes": 1079300
     },
     {
       "url": "https://raw.githubusercontent.com/posstos/ai-relay-welfare/main/README.md",
@@ -144,35 +144,35 @@
       "role": "agg",
       "candidates": 0,
       "domains": 43,
-      "bytes": 720765
+      "bytes": 721088
     },
     {
       "url": "https://tools.launchllama.co/products/opencheap",
       "role": "agg",
       "candidates": 0,
-      "domains": 24,
-      "bytes": 64580
+      "domains": 23,
+      "bytes": 64471
     },
     {
       "url": "https://www.cocoloop.cn",
       "role": "agg",
       "candidates": 0,
       "domains": 15,
-      "bytes": 336325
+      "bytes": 337759
     },
     {
       "url": "https://www.openprice.cc",
       "role": "agg",
       "candidates": 0,
-      "domains": 6,
-      "bytes": 180372
+      "domains": 7,
+      "bytes": 183495
     },
     {
       "url": "https://www.cocoloop.cn/t/topic/22317",
       "role": "agg",
       "candidates": 0,
       "domains": 12,
-      "bytes": 194519
+      "bytes": 194194
     },
     {
       "url": "https://raw.githubusercontent.com/bubblevv/ai-api-gongyi-nav/main/README.md",
@@ -186,7 +186,7 @@
       "role": "modelindex",
       "candidates": 0,
       "domains": 0,
-      "bytes": 167788
+      "bytes": 168167
     },
     {
       "url": "https://apitokennav.com",
@@ -200,7 +200,7 @@
       "role": "intel",
       "candidates": 0,
       "domains": 20,
-      "bytes": 395903
+      "bytes": 391417
     },
     {
       "url": "https://raw.githubusercontent.com/oniondas/Awesome-Hidden-AI-Credits-Free/main/README.md",
@@ -228,14 +228,14 @@
       "role": "agg",
       "candidates": 0,
       "domains": 4,
-      "bytes": 120916
+      "bytes": 120490
     },
     {
       "url": "https://getcheapai.com",
       "role": "agg",
       "candidates": 0,
-      "domains": 17,
-      "bytes": 327419
+      "domains": 18,
+      "bytes": 323876
     },
     {
       "url": "https://raw.githubusercontent.com/jliushi/ai-relay/main/README.md",
@@ -249,14 +249,14 @@
       "role": "seed",
       "candidates": 14,
       "domains": 0,
-      "bytes": 111880
+      "bytes": 111342
     },
     {
       "url": "https://opencheap.si",
       "role": "seed",
       "candidates": 1,
-      "domains": 20,
-      "bytes": 365545
+      "domains": 18,
+      "bytes": 386920
     },
     {
       "url": "https://grandet.ai",
@@ -269,15 +269,15 @@
       "url": "https://www.aiapipk.com/directory",
       "role": "agg",
       "candidates": 0,
-      "domains": 20,
-      "bytes": 231440
+      "domains": 18,
+      "bytes": 230534
     },
     {
       "url": "https://www.getcheapai.com/model?sort=input",
       "role": "agg",
       "candidates": 0,
       "domains": 9,
-      "bytes": 241159
+      "bytes": 241137
     },
     {
       "url": "https://raw.githubusercontent.com/howardpen9/awesome-ai-api-proxy/main/README.md",
@@ -319,7 +319,7 @@
       "role": "agg",
       "candidates": 0,
       "domains": 30,
-      "bytes": 153462
+      "bytes": 153591
     },
     {
       "url": "https://raw.githubusercontent.com/bnlbnf/relaywatch/main/README.md",
@@ -333,7 +333,7 @@
       "role": "seed",
       "candidates": 2,
       "domains": 7,
-      "bytes": 190594
+      "bytes": 190562
     }
   ],
   "failed_sources": []
