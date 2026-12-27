@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T21:13:44Z",
+  "last_updated": "2026-12-27T12:22:09Z",
   "prompt_version": "2026-11-25.1",
   "coverage": {
     "sources_configured": 46,
@@ -263,7 +263,7 @@
       "role": "agg",
       "candidates": 0,
       "domains": 2,
-      "bytes": 32104
+      "bytes": 32174
     },
     {
       "url": "https://www.aiapipk.com/directory",
