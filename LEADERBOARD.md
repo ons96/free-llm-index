@@ -1,8 +1,8 @@
 # Free LLM API leaderboard
 
-Auto-generated 2026-12-29T14:15:03Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
+Auto-generated 2026-12-29T22:56:56Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
 
-**54** ranked providers · **31** more with quota but no verified model tier · **142** unverified entries · baseline = MiniMax M3.1 Flash (p50).
+**54** ranked providers · **31** more with quota but no verified model tier · **143** unverified entries · baseline = MiniMax M3.1 Flash (p50).
 
 | # | Provider | Best free model | Tier | Daily check-in | Rate limit | Signup | Endpoint | Score |
 |---|----------|-----------------|------|----------------|------------|--------|----------|-------|
@@ -39,7 +39,7 @@ These publish a daily quota but never name a benchmark-listed model, so they can
 | Provider | Daily check-in | Models advertised | Rate limit | Signup | Endpoint |
 |---|---|---|---|---|---|
 | Future Hub | $20.00 | 59 | — | github | [api.futureppo.top](https://api.futureppo.top/v1) |
-| Ultra Router | $28.00 | — | — | email | [ultrarouter.org](https://ultrarouter.org/v1) |
+| Ultra Router | $28.00 | 1 | — | email | [ultrarouter.org](https://ultrarouter.org/v1) |
 | 橘子API | $50.00 | 80 | — | email | [api.juziai.cc](https://api.juziai.cc/v1) |
 | 贾维斯公益站 | $42.24 | — | — | email | [jarvisai.to](https://jarvisai.to/register) |
 | Rinko NAI 生图公益站 | $3.52 | — | — | unknown | [nai.rinko.ai](https://nai.rinko.ai/sign-up) |
