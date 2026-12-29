@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-29T01:22:32Z",
+  "last_updated": "2026-12-29T14:15:03Z",
   "prompt_version": "2026-11-25.1",
   "coverage": {
     "sources_configured": 46,
-    "sources_ok": 46,
-    "sources_failed": 0,
+    "sources_ok": 45,
+    "sources_failed": 1,
     "providers_total": 254,
     "providers_ranked": 54,
     "providers_quota_only": 31,
@@ -336,5 +336,10 @@
       "bytes": 190129
     }
   ],
-  "failed_sources": []
+  "failed_sources": [
+    {
+      "url": "https://grandet.ai",
+      "error": "all tiers failed: relay: relay not configured; reader: HTTP 422; stealthy: ModuleNotFoundError: No module named 'scrapling'"
+    }
+  ]
 }
