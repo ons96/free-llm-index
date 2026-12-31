@@ -1,8 +1,8 @@
 # Free LLM API leaderboard
 
-Auto-generated 2026-12-31T13:40:48Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
+Auto-generated 2026-12-31T22:57:56Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
 
-**54** ranked providers · **32** more with quota but no verified model tier · **143** unverified entries · baseline = MiniMax M3.1 Flash (p50).
+**54** ranked providers · **31** more with quota but no verified model tier · **143** unverified entries · baseline = MiniMax M3.1 Flash (p50).
 
 | # | Provider | Best free model | Tier | Daily check-in | Rate limit | Signup | Endpoint | Score |
 |---|----------|-----------------|------|----------------|------------|--------|----------|-------|
@@ -22,7 +22,7 @@ Auto-generated 2026-12-31T13:40:48Z by the GitHub Actions pipeline in this repo.
 | 14 | **Key智API** | DeepSeek V4.1 Flash | 84 | — | — | email | [aitokey.top](https://aitokey.top) | 29.9 |
 | 15 | **OpenCSG** | DeepSeek V4.1 Flash | 84 | — | — | email | [opencsg.com](https://opencsg.com/aigateway/v1) | 29.9 |
 | 16 | **墨白公益站** | DeepSeek V4.1 Flash | 84 | 1 CNY | — | email | [new.ai.hinswu.top](https://new.ai.hinswu.top/sign-up) | 29.9 |
-| 17 | **1,300+ models. Best Prices.** | GPT-6.1 Sol | 99 | — | — | unknown | [antseedstats.com](https://antseedstats.com/network) | 29.4 |
+| 17 | **1,400+ models. Best Prices.** | GPT-6.1 Sol | 99 | — | — | unknown | [antseedstats.com](https://antseedstats.com/network) | 29.4 |
 | 18 | **ChatflowsAI 公益站** | GPT-6 Astra | 99 | 50 pts | — | unknown | [ai.chatflowsai.com](https://ai.chatflowsai.com/register) | 29.4 |
 | 19 | **FreeGG** | GPT-6.1 Sol | 99 | 20 CNY | — | unknown | [freegg.app](https://freegg.app/sign-up) | 29.4 |
 | 20 | **OmniRush** | GPT-6 Astra | 99 | — | — | unknown | [omnirush.ai](https://omnirush.ai/console) | 29.4 |
@@ -32,7 +32,7 @@ Auto-generated 2026-12-31T13:40:48Z by the GitHub Actions pipeline in this repo.
 | 24 | **HyxAPI** | GPT 5 | 73 | 15 CNY | — | github | [hyxware.com](https://hyxware.com/auth?mode=register) | 28.9 |
 | 25 | **Any Router** | GPT-5.6 Sol | 91 | 25 usd | — | invite | [anyrouter.top](https://anyrouter.top/register) | 28.8 |
 
-## Generous quotas, model tier not verifiable (32)
+## Generous quotas, model tier not verifiable (31)
 
 These publish a daily quota but never name a benchmark-listed model, so they cannot be scored on quality. Sorted by normalized check-in value; verify the model list before trusting one.
 
