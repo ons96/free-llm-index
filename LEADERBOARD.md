@@ -1,8 +1,8 @@
 # Free LLM API leaderboard
 
-Auto-generated 2027-01-01T14:11:28Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
+Auto-generated 2027-01-01T23:00:40Z by the GitHub Actions pipeline in this repo. Tier scores: `live:modelbenchmark.io`. Full data: `free_llm_providers.csv` / `.json`.
 
-**54** ranked providers · **31** more with quota but no verified model tier · **143** unverified entries · baseline = MiniMax M3.1 Flash (p50).
+**55** ranked providers · **32** more with quota but no verified model tier · **142** unverified entries · baseline = MiniMax M3.1 Flash (p50).
 
 | # | Provider | Best free model | Tier | Daily check-in | Rate limit | Signup | Endpoint | Score |
 |---|----------|-----------------|------|----------------|------------|--------|----------|-------|
@@ -32,7 +32,7 @@ Auto-generated 2027-01-01T14:11:28Z by the GitHub Actions pipeline in this repo.
 | 24 | **HyxAPI** | GPT 5 | 73 | 15 CNY | — | github | [hyxware.com](https://hyxware.com/auth?mode=register) | 28.9 |
 | 25 | **Any Router** | GPT-5.6 Sol | 91 | 25 usd | — | invite | [anyrouter.top](https://anyrouter.top/register) | 28.8 |
 
-## Generous quotas, model tier not verifiable (31)
+## Generous quotas, model tier not verifiable (32)
 
 These publish a daily quota but never name a benchmark-listed model, so they cannot be scored on quality. Sorted by normalized check-in value; verify the model list before trusting one.
 
